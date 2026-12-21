@@ -15,10 +15,10 @@ const D=(id,label,jump,where)=>({id,group:G_DELIVERED,label,jump,where});
 const P=(id,label,provide,where,src)=>({id,group:G_PROVIDE,label,provide,where,src});
 export const CHECK={
  apple:[
-  D('d-listing','Listing text pasted','dl-listing','Distribution > version page'),
+  D('d-listing','Listing text and What\'s New pasted','dl-listing','Distribution > version page'),
   D('d-category','Category set to Travel','dl-category','App Information'),
   D('d-graphics','Icon, header and search graphics uploaded','dl-graphics','Product page assets'),
-  D('d-shots','Screenshots uploaded in order (both sizes)','dl-shots','Version page > Screenshots'),
+  D('d-shots','Screenshots uploaded in order: iPhone 6.9-inch, iPhone 6.3-inch, iPad 13-inch','dl-shots','Version page > Screenshots'),
   P('account','Developer account and seller name','Organization account. Seller name shown on the store: Openline. Legal entity: Openline EOOD, matching the D-U-N-S record. Account Holder: Paul Fleury.','App Store Connect > Business / Users and Access'),
   P('bundle','Bundle ID, SKU and primary language','Bundle ID: [BUNDLE_ID], identical to the signed build. SKU: [UNIQUE_SKU]. Primary language: English (U.S.).','App Information',SRC.appleInfo),
   P('urls','Privacy Policy and Support URLs','Privacy Policy URL: https://openline.com/privacy (public, working). Support URL: https://openline.com/contact. Marketing URL is optional.','App Information / version page',SRC.appleInfo),
@@ -32,10 +32,10 @@ export const CHECK={
   P('build','Signed build attached','Version [VERSION], build [BUILD_NUMBER], built with a current Xcode SDK. Processed and ready in App Store Connect.','Version page > Build',SRC.appleInfo)
  ],
  google:[
-  D('d-listing','Listing text pasted','dl-listing','Main store listing'),
+  D('d-listing','Listing text and What\'s New pasted','dl-listing','Main store listing'),
   D('d-category','Category set to Travel and Local','dl-category','Store settings'),
   D('d-graphics','Icon and feature graphic uploaded','dl-graphics','Main store listing > Graphics'),
-  D('d-shots','Phone screenshots uploaded in order, with alt text','dl-shots','Main store listing > Phone screenshots'),
+  D('d-shots','Phone and tablet screenshots uploaded in order, with alt text','dl-shots','Main store listing > Phone, 7-inch and 10-inch tablet screenshots'),
   P('account','Developer account and name','Organization account. Developer name shown on Play: Openline. Legal entity: Openline EOOD. Confirm account verification is complete.','Play Console > Account details'),
   P('package','Package name and app signing','Package name: com.openline.esim. Signed Android App Bundle with Play App Signing enabled.','Release > Setup > App signing'),
   P('contact','Store contact details','Public contact email: [SUPPORT_EMAIL]. Website: https://openline.com. Phone is optional.','Store settings > Store listing contact details'),

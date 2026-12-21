@@ -57,3 +57,5 @@
 .dl-links span{font-size:12px;color:var(--dl-muted)}.dl-links{flex-wrap:wrap}
 @media(max-width:600px){.dl-provide{flex-direction:column}}
 .dl-group li>div{flex:1;min-width:0}
+
+.dl-shotset:has(img[src*=ipad],img[src*=tablet]) .dl-shots{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
