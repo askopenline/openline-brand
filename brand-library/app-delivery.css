@@ -58,4 +58,8 @@
 @media(max-width:600px){.dl-provide{flex-direction:column}}
 .dl-group li>div{flex:1;min-width:0}
 
-.dl-shotset:has(img[src*=ipad],img[src*=tablet]) .dl-shots{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.dl-shotset.is-large .dl-shots{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.dl-devices{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:0 0 32px}
+.dl-devices a{display:flex;flex-direction:column;gap:4px;background:#fff;border:1px solid var(--dl-line);border-radius:12px;padding:14px;color:#171717;text-decoration:none;font-size:13px}.dl-devices a:hover{border-color:#171717}
+.dl-devices small{color:#a34100;font-weight:600;font-size:12px}.dl-devices b{font-size:14px}.dl-devices span{color:var(--dl-muted);font-size:12px}.dl-devices em{font-style:normal;font-size:12px;font-weight:600;color:var(--dl-ok);margin-top:auto}
+.dl-shotset{scroll-margin-top:180px}.dl-set-head{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:4px}.dl-set-head h3{margin:0;font-size:20px}

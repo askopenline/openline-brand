@@ -1,5 +1,5 @@
 {
-  "version": "2.8.7",
+  "version": "3.0.1",
   "files": [
     {
       "path": "artwork.json",
@@ -16680,6 +16680,936 @@
       "bytes": 1080957,
       "sha256": "315621b81f27f205ff8d79369b9ceb5a701f587fa8b42f25ee213c4f6f1ce89a",
       "url": "https://brand.openline.com/app-v3/recommended/apple-creative/universal-light.png"
+    },
+    {
+      "path": "app-v5/apple/graphics/alternates/header-light.png",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/alternates/header-light.png",
+      "bytes": 894877,
+      "sha256": "e7168e82e966582a463053b5f6b5e567ff5f3ee205e54473768a5c8e5748d57a"
+    },
+    {
+      "path": "app-v5/apple/graphics/alternates/header-light.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/alternates/header-light.thumb.webp",
+      "bytes": 13204,
+      "sha256": "3686b9d2a7a97ca8a4c82826321d7dc3e748fdd7286b1a5906d3bd3528bb8a1c"
+    },
+    {
+      "path": "app-v5/apple/graphics/alternates/search-1920-light.png",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/alternates/search-1920-light.png",
+      "bytes": 542693,
+      "sha256": "c48ce35cce9ba6841afea42d96c338e2f6d80884288dccecec9e83e9d47fda9a"
+    },
+    {
+      "path": "app-v5/apple/graphics/alternates/search-1920-light.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/alternates/search-1920-light.thumb.webp",
+      "bytes": 15994,
+      "sha256": "9552b928e338ff47e33fade87fb963cdf54516f6e9c9530164f185f1fdf27f27"
+    },
+    {
+      "path": "app-v5/apple/graphics/alternates/search-light.png",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/alternates/search-light.png",
+      "bytes": 1031454,
+      "sha256": "56d7ee1552f10ab78ab51837cc5eadc5adf1c35c3e50c776a8c8d357e80c7653"
+    },
+    {
+      "path": "app-v5/apple/graphics/alternates/search-light.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/alternates/search-light.thumb.webp",
+      "bytes": 15834,
+      "sha256": "1cb4839e7e659fb95f5af7ff7ea9ddd9ea1d39a1bda390ddc9691ed8852eec0d"
+    },
+    {
+      "path": "app-v5/apple/graphics/alternates/universal-light.png",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/alternates/universal-light.png",
+      "bytes": 1906182,
+      "sha256": "32ebbac977f259a69ad13b1f1e75babce4f0996f850be860e22b27294e618e67"
+    },
+    {
+      "path": "app-v5/apple/graphics/alternates/universal-light.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/alternates/universal-light.thumb.webp",
+      "bytes": 16410,
+      "sha256": "16f86fdd434e1027a203c4d7c862922343cc671395f5664239a0c83ce384b2c9"
+    },
+    {
+      "path": "app-v5/apple/graphics/app-icon-1024.png",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/app-icon-1024.png",
+      "bytes": 16914,
+      "sha256": "766fe0ad0d6c0aa7cddf66239a116d7edf2587f7b08710c375f13ccc33e69ac5"
+    },
+    {
+      "path": "app-v5/apple/graphics/app-icon-1024.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/app-icon-1024.thumb.webp",
+      "bytes": 3442,
+      "sha256": "434cef95d0b2ffe719036da3b084675e7bc2eda69277006dff96127cdd81c767"
+    },
+    {
+      "path": "app-v5/apple/graphics/header.png",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/header.png",
+      "bytes": 911095,
+      "sha256": "13c650a39c2bc9f2096e4720664f2e3754ede6aa7379a888d269f2edc12684c8"
+    },
+    {
+      "path": "app-v5/apple/graphics/header.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/header.thumb.webp",
+      "bytes": 14758,
+      "sha256": "b900a89616475c276e86c6ceb9ae0ce1b3fa69729c99db44c67a71d8dd0c5ff4"
+    },
+    {
+      "path": "app-v5/apple/graphics/search-1920.png",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/search-1920.png",
+      "bytes": 542444,
+      "sha256": "22c16d5ee7fd72a5b51c8c5b11cc76308be183bce4d41c44e29b2dab512f5ada"
+    },
+    {
+      "path": "app-v5/apple/graphics/search-1920.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/search-1920.thumb.webp",
+      "bytes": 17656,
+      "sha256": "7b96b56bd1bec9a8cad63585865c0943ffa53f4b907ee32003f6813ced48bdd2"
+    },
+    {
+      "path": "app-v5/apple/graphics/search.png",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/search.png",
+      "bytes": 1046482,
+      "sha256": "9aca8b78e78f79cad44bca54fe4f5ef3a8c45d4bfdb00c8d1b5b4c1968d51986"
+    },
+    {
+      "path": "app-v5/apple/graphics/search.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/search.thumb.webp",
+      "bytes": 17570,
+      "sha256": "41c7126d746c2d984153beb4646345b97e01091bc01e51532ca0fcd470015025"
+    },
+    {
+      "path": "app-v5/apple/graphics/universal.png",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/universal.png",
+      "bytes": 1934454,
+      "sha256": "f55e5bfc3f20ff7ade8c590e07398dd5828b08845fca9dd41c28ba2a5329b8f7"
+    },
+    {
+      "path": "app-v5/apple/graphics/universal.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/graphics/universal.thumb.webp",
+      "bytes": 18134,
+      "sha256": "d9ad3f2b7dffc5f4e0b1769793da545ab280955162c8753ad665739fd7af53b9"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/01-home.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/01-home.png",
+      "bytes": 1150535,
+      "sha256": "43c9a55407909000f7062d690e34d6f0a349df2d92af8945c2a633449cd16483"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/01-home.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/01-home.thumb.webp",
+      "bytes": 23996,
+      "sha256": "5b52e0de1bc18cec8762b724ea3fd74c87955388f6f171bbf88eaad2a4e5f18e"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/02-explore.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/02-explore.png",
+      "bytes": 969731,
+      "sha256": "0d47bcc5d70ccd5998f2047fe4158076af9aaebdba7d232f2a01cdc55c8cab6b"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/02-explore.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/02-explore.thumb.webp",
+      "bytes": 22088,
+      "sha256": "8adb618a50dc08996848c0ca62e2cf0821fae39300d5d1ab6918660042ff2275"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/03-choose-plan-type.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/03-choose-plan-type.png",
+      "bytes": 1119084,
+      "sha256": "4958161943ce50bec92087604960f9a8d7b5fdd123cdb37d9495adc4cbd5a635"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/03-choose-plan-type.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/03-choose-plan-type.thumb.webp",
+      "bytes": 24230,
+      "sha256": "266305c2b3a6fe77c77cba079f7b4f8fdb82aa3d1259034bb08f988796e5669d"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/04-cart-and-payment.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/04-cart-and-payment.png",
+      "bytes": 1103777,
+      "sha256": "8c6956436d017d08719d26be3bfc34a3d3ffb1fe584b3fb3c90e3646b6d761ff"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/04-cart-and-payment.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/04-cart-and-payment.thumb.webp",
+      "bytes": 18440,
+      "sha256": "5f1a74cb6c2bfb1db055041f139eab878b82cc662fc911ef3f17d40d6c75589a"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/05-after-paying.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/05-after-paying.png",
+      "bytes": 1075243,
+      "sha256": "f1b76f65a4b52db8e70a949df5f0beb8a6494e03dbe626689033d840e8b99dbb"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/05-after-paying.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/05-after-paying.thumb.webp",
+      "bytes": 22218,
+      "sha256": "17a562488cfca1232b989b1c046ac97bced05d783a71faa2717098dad987e998"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/06-my-esims.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/06-my-esims.png",
+      "bytes": 932104,
+      "sha256": "9b106e9844cbdbf5faa0b008801fe068c074d4e5520de2d40b744f1fa198a0c5"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/06-my-esims.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/06-my-esims.thumb.webp",
+      "bytes": 22354,
+      "sha256": "2949dee4f8402d4945e473f93467b818df5e2c944e75237db8898de511a104c5"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/07-esim-details.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/07-esim-details.png",
+      "bytes": 1101488,
+      "sha256": "0e167f6baf1f71762d1478c9014b1815a85bf7ea7f1474b2acc88de2293414e2"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/07-esim-details.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/07-esim-details.thumb.webp",
+      "bytes": 22536,
+      "sha256": "28569a7bba4a4d76814ba1203107736b2cbf0c55371717e6ad299de8640b366a"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/08-support.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/08-support.png",
+      "bytes": 1188000,
+      "sha256": "7d0f3a1cf292ef283bd09977cf4a965fbedb0f3fc47dd84c589749e3e81f0caf"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/08-support.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/08-support.thumb.webp",
+      "bytes": 20238,
+      "sha256": "2031ab54da141499670607c31a47d4f491d5240f1ec38a53d26b86430edde4e0"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/01-home.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/01-home.png",
+      "bytes": 1069022,
+      "sha256": "db3d8d4c10388aa81f86d503b6438170269ff9b0871846b827db3021c68ef984"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/01-home.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/01-home.thumb.webp",
+      "bytes": 21736,
+      "sha256": "095bc1f4527c929b292f8d442e2921d487db32c26d2f5c1466df78d53e401f6f"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/02-explore.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/02-explore.png",
+      "bytes": 950964,
+      "sha256": "c39c20655687c850ea3e1ac478be205fed4eec41c9d39d957cd70b6d22c4da48"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/02-explore.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/02-explore.thumb.webp",
+      "bytes": 18550,
+      "sha256": "8b50338e9b4d5e93bd38c71c57273bfb4c4188c7a0501a90458d8566f29261d3"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/03-choose-plan-type.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/03-choose-plan-type.png",
+      "bytes": 1066248,
+      "sha256": "07f4395f3624cb714826d849649384f714ae98253c092496205d1cab969ed061"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/03-choose-plan-type.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/03-choose-plan-type.thumb.webp",
+      "bytes": 22536,
+      "sha256": "f1f7aa4c0f55e21fc0d882d99f345e5145c8171e7c64366c182ed44c25933e8b"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/04-cart-and-payment.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/04-cart-and-payment.png",
+      "bytes": 937404,
+      "sha256": "ac2a4cdcb5cae73e43e8552ca45780ff39bf8adad38ce5c5dc1179355c1db160"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/04-cart-and-payment.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/04-cart-and-payment.thumb.webp",
+      "bytes": 14344,
+      "sha256": "4bb90a74b469f18ab02edb573150163c15cc0beb007e201a09556608ae670057"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/05-after-paying.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/05-after-paying.png",
+      "bytes": 943480,
+      "sha256": "c8929f7767c9853a4936c3efb7bd479ef804123aedf811ae7699e9716cd0accb"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/05-after-paying.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/05-after-paying.thumb.webp",
+      "bytes": 17324,
+      "sha256": "ff310de8a2a4e87192676159fa08919e19e5ed8f77f2595b9ea1a09875aff672"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/06-my-esims.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/06-my-esims.png",
+      "bytes": 865227,
+      "sha256": "03c82228e4c06b287271f43c1f84f3ace3eb5bb5bc893ba30295b20e41b32408"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/06-my-esims.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/06-my-esims.thumb.webp",
+      "bytes": 18462,
+      "sha256": "37ee059004e8c56b77a99c154e18aaf28c360dff9e8095b1931b74f829dc2e44"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/07-esim-details.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/07-esim-details.png",
+      "bytes": 998553,
+      "sha256": "e4b085118a3869e857d42e5d073e609f8ac14286889ea6aaf097221ef87c0be7"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/07-esim-details.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/07-esim-details.thumb.webp",
+      "bytes": 20004,
+      "sha256": "04673de1dcf8550a1a1dfb09de91763f8c95fe1ed055880efd17045e6586dad9"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/08-support.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/08-support.png",
+      "bytes": 1042166,
+      "sha256": "591c49e5a63ccf428117de0a4f454849caef7015bdd8fac5b74ab7ed5c9936de"
+    },
+    {
+      "path": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/08-support.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/08-support.thumb.webp",
+      "bytes": 15794,
+      "sha256": "2118a0fb354511479d930f5e4c671133cf1d0f02324dd32c4f74071b99d44241"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/01-explore-countries.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.3in-1206x2622/01-explore-countries.png",
+      "bytes": 870386,
+      "sha256": "330c3d693b14bf7ea615c0188bca5e448b90f7081783383b80b6aa4a0c64cf0c"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/01-explore-countries.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.3in-1206x2622/01-explore-countries.thumb.webp",
+      "bytes": 17336,
+      "sha256": "73308dd42d9e569d8e7e8f5989d199197e40cf0ee3c24d5184606ebab05b0b22"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/02-choose-plan-type.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.3in-1206x2622/02-choose-plan-type.png",
+      "bytes": 844857,
+      "sha256": "f2766371bee1b57c2d0f209fc3046e9ec5c21a792f1bfbe6f3f8e5cf420d4782"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/02-choose-plan-type.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.3in-1206x2622/02-choose-plan-type.thumb.webp",
+      "bytes": 15482,
+      "sha256": "4491cef48969814def32c0e8222a4bc200cd2a5cd67a4918960023f90b350260"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/03-pick-your-data.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.3in-1206x2622/03-pick-your-data.png",
+      "bytes": 983208,
+      "sha256": "7aa1f8523c708dd0f6e6b18d63b412c2a6c53989b92abbca89f914115845b003"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/03-pick-your-data.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.3in-1206x2622/03-pick-your-data.thumb.webp",
+      "bytes": 16438,
+      "sha256": "3253fda117b7950e3612b9d8b532a4dc60700f42f908ecb736a5afc316f1f49f"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/04-pay-your-way.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.3in-1206x2622/04-pay-your-way.png",
+      "bytes": 993814,
+      "sha256": "5ac95265df216be273ba7f17d4d1c61c5eb5aef8a263f8e9d0fe6b5773294c16"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/04-pay-your-way.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.3in-1206x2622/04-pay-your-way.thumb.webp",
+      "bytes": 17724,
+      "sha256": "bd76b64cec881f42db6048a411ab718ada815749310abcbdc52bca366fa1cd51"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/05-activation-timing.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.3in-1206x2622/05-activation-timing.png",
+      "bytes": 1031276,
+      "sha256": "5a0d74af02b6ce13749847763ae681cfbd21d411e9be0a9c737e714e67dfb590"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/05-activation-timing.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.3in-1206x2622/05-activation-timing.thumb.webp",
+      "bytes": 19980,
+      "sha256": "2244f9c9f2798da389a2255bae06143c232eed7156a19165add42d1c480dfc5b"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/06-install-esim.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.3in-1206x2622/06-install-esim.png",
+      "bytes": 673125,
+      "sha256": "5511f271572f043e5ed15b76e0cb0b543d3f28eb7e893745dd3fa78ba37f8e46"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/06-install-esim.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.3in-1206x2622/06-install-esim.thumb.webp",
+      "bytes": 17668,
+      "sha256": "4c91e46cc3a0e99faafa66c5d3e7a5ba4ab3e4beabb0ffbe99203f97463b40ee"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/07-track-your-data.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.3in-1206x2622/07-track-your-data.png",
+      "bytes": 1078262,
+      "sha256": "4de08094f638135b9689457c90477c41268e400f4c0a760b8f27833386fc3ab5"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/07-track-your-data.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.3in-1206x2622/07-track-your-data.thumb.webp",
+      "bytes": 17820,
+      "sha256": "e8adfd84c9d0bcc332420747b480c55824c7b714e9fa7f2303fa17706f06f97b"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/08-support-with-gary.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.3in-1206x2622/08-support-with-gary.png",
+      "bytes": 962384,
+      "sha256": "dd3feb4f8ad7aa765313cb76cd7b96c3a053f86319d29cca6093ecda7499495a"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/08-support-with-gary.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.3in-1206x2622/08-support-with-gary.thumb.webp",
+      "bytes": 10056,
+      "sha256": "8519f9715bbeb04e0ae33e623e73799dbc41d92994fb512cc206f15766fa3783"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/01-explore-countries.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.9in-1320x2868/01-explore-countries.png",
+      "bytes": 973742,
+      "sha256": "d66211c4e114d3df193d32bac7437b212c44d7fdf759e46feb8e31cf646af428"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/01-explore-countries.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.9in-1320x2868/01-explore-countries.thumb.webp",
+      "bytes": 17438,
+      "sha256": "cada451475c6d5be352a32de9fa14d52dd9d1ed6d3ae6dc273458d455060d052"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/02-choose-plan-type.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.9in-1320x2868/02-choose-plan-type.png",
+      "bytes": 941066,
+      "sha256": "788f7985837aa339bbc17146f4ed6261db2fb8ed8149cbb3153786558d9e45b8"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/02-choose-plan-type.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.9in-1320x2868/02-choose-plan-type.thumb.webp",
+      "bytes": 15626,
+      "sha256": "33864841e8635f81d95e3f8a0b71eb46ebebf81e75de50f7dc7212d80534f309"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/03-pick-your-data.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.9in-1320x2868/03-pick-your-data.png",
+      "bytes": 1101177,
+      "sha256": "3cbfd1bbcd030ddfa438b285b74f98498db222879c799ac4c258d9c5517304e2"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/03-pick-your-data.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.9in-1320x2868/03-pick-your-data.thumb.webp",
+      "bytes": 16490,
+      "sha256": "bee67f86a48cbd4df8bfd58c04d7be56ff54a0e0c04547a6d2b605319ed66296"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/04-pay-your-way.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.9in-1320x2868/04-pay-your-way.png",
+      "bytes": 1113615,
+      "sha256": "ce9e1e265c7a7c56d0d0bb3058272f88c5ad57147bad7fc26122e6376210531d"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/04-pay-your-way.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.9in-1320x2868/04-pay-your-way.thumb.webp",
+      "bytes": 17786,
+      "sha256": "4217a03de9f9a3bf07ed0f88f713544def66f8f58ba3c1efb78c0aab5ac49434"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/05-activation-timing.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.9in-1320x2868/05-activation-timing.png",
+      "bytes": 1148137,
+      "sha256": "e68558e3cfc87e50ff0445d69c64f1541bbfd36f3f7d8591b9f2348892087ca3"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/05-activation-timing.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.9in-1320x2868/05-activation-timing.thumb.webp",
+      "bytes": 20132,
+      "sha256": "3ec4d872decdcb007273aed01b1c27df55d3008c0e7182a1dd226174b1436814"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/06-install-esim.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.9in-1320x2868/06-install-esim.png",
+      "bytes": 742503,
+      "sha256": "d78e2c3a5cdae5fb94e126b14995d1a67eab2d3b8db08efa9a8811cbb14915f1"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/06-install-esim.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.9in-1320x2868/06-install-esim.thumb.webp",
+      "bytes": 17786,
+      "sha256": "b06ad57fb69a047fc2dffc4ab37b2b4b30cdf05ee2dd17f850a5fde4d8ab1821"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/07-track-your-data.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.9in-1320x2868/07-track-your-data.png",
+      "bytes": 1204892,
+      "sha256": "ceca98deee6efe4fbb84dc50320cc7610abfe78b8e9a2418b15f07d91427623f"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/07-track-your-data.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.9in-1320x2868/07-track-your-data.thumb.webp",
+      "bytes": 17994,
+      "sha256": "655b71e477f2ca7bdc83c94703b270064ff23e998e9dd36121ee2bfc5da1a33e"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/08-support-with-gary.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.9in-1320x2868/08-support-with-gary.png",
+      "bytes": 1083191,
+      "sha256": "b3fa473eedc995a2655f6665c41ea3388a667ea9878285a027b2fbadec78c851"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/08-support-with-gary.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-6.9in-1320x2868/08-support-with-gary.thumb.webp",
+      "bytes": 10316,
+      "sha256": "eb6e9dc444cc4e23eff65f1d5ccce407670d8f7056a7c53d64bdf6c3ec9de9c5"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/01-explore-countries.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-closed-1398x2034/01-explore-countries.png",
+      "bytes": 519529,
+      "sha256": "5c7d6926a651ae2892c19b9bc0ac7ba492123703c9a4e9e31cce5952df4c7fb8"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/01-explore-countries.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-closed-1398x2034/01-explore-countries.thumb.webp",
+      "bytes": 19002,
+      "sha256": "d0e9ab8adeb6e00fb0b2af55490a02fecc1238cfe1b7e50e09b1d1b8a981eb77"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/02-choose-plan-type.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-closed-1398x2034/02-choose-plan-type.png",
+      "bytes": 590831,
+      "sha256": "c67f0fa221886025c32dc3d77010d18308aceddb80dc8d415b438ea68a5189e5"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/02-choose-plan-type.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-closed-1398x2034/02-choose-plan-type.thumb.webp",
+      "bytes": 18020,
+      "sha256": "a367da1e4fc81d09ec9457792fbbdd454518193cccc29745a60e2b040da54e5b"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/03-pick-your-data.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-closed-1398x2034/03-pick-your-data.png",
+      "bytes": 601812,
+      "sha256": "7a5e5c86eec41669597fc1baed641fee1fccc8203dc0394bdcd2087014fd8451"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/03-pick-your-data.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-closed-1398x2034/03-pick-your-data.thumb.webp",
+      "bytes": 17968,
+      "sha256": "c3c239222207c90a59ea6caa253b2e8fd9882cdee890b9a472e6717a7c2ba890"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/04-pay-your-way.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-closed-1398x2034/04-pay-your-way.png",
+      "bytes": 559182,
+      "sha256": "9c1a0c027e616869b79abc3b752a21785082fc076f0ddad89a861148a65aba8e"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/04-pay-your-way.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-closed-1398x2034/04-pay-your-way.thumb.webp",
+      "bytes": 17626,
+      "sha256": "b166f3c517c9479aeb9682930d180e6938de59162ea30dcdce771dacb60461cf"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/05-activation-timing.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-closed-1398x2034/05-activation-timing.png",
+      "bytes": 560555,
+      "sha256": "f40e245c1f4502054270a550663cf875b3f5fc921d357ae241312651ac9a5df1"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/05-activation-timing.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-closed-1398x2034/05-activation-timing.thumb.webp",
+      "bytes": 21116,
+      "sha256": "756006633875afc64c55fb13f665a3eae6375bc84943a8e599685c357cf9587c"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/06-install-esim.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-closed-1398x2034/06-install-esim.png",
+      "bytes": 425061,
+      "sha256": "bc7855dcc882765078c63e60af5586fc2469ad18febe135bfec5da861f9c6fc6"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/06-install-esim.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-closed-1398x2034/06-install-esim.thumb.webp",
+      "bytes": 18160,
+      "sha256": "0299fd53f5a0df85a6b1cac4a15852b2032221498dbbf2a0e91a3a018618cc6b"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/07-track-your-data.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-closed-1398x2034/07-track-your-data.png",
+      "bytes": 588649,
+      "sha256": "e02a6384c75ec8714c648424ff82dc53f98a63ed1d276e30bcba996de642ce1c"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/07-track-your-data.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-closed-1398x2034/07-track-your-data.thumb.webp",
+      "bytes": 18184,
+      "sha256": "53fdc3ad2798dc368724bfcc79e2fee90d2122db7eeae4158b3a4bbce4d11de4"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/08-support-with-gary.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-closed-1398x2034/08-support-with-gary.png",
+      "bytes": 743354,
+      "sha256": "0fc7ef815a8e7a173ee983f44c92c3ebfcf7e2cd5ab310d814e21a569289f062"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/08-support-with-gary.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-closed-1398x2034/08-support-with-gary.thumb.webp",
+      "bytes": 13672,
+      "sha256": "8f5bd9e0b7ebe8331bf8777812647982e2c775cade21f1f502276b0b4a2e8e65"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/01-home.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-open-2853x2007/01-home.png",
+      "bytes": 1235435,
+      "sha256": "32c6875c3d8cb016cf78ff4bd6a2d2f761ecf2be55ad7e7878d434cabc0a9250"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/01-home.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-open-2853x2007/01-home.thumb.webp",
+      "bytes": 20864,
+      "sha256": "24a6e6fcd4491f836631e314b0b47246daffd8788ed7db91fe0c1b4a15f19d17"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/02-explore.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-open-2853x2007/02-explore.png",
+      "bytes": 1011719,
+      "sha256": "0ad95601eb1d023c01fa91d87081cbdc68e261e541897146fb8f4dec05994fcf"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/02-explore.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-open-2853x2007/02-explore.thumb.webp",
+      "bytes": 20326,
+      "sha256": "ca7749891dab06973d37750dbbae291f5bb719002539693fb4dba344d49d17bb"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/03-choose-plan-type.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-open-2853x2007/03-choose-plan-type.png",
+      "bytes": 1097772,
+      "sha256": "5fb9d00404bb34693120759a548f69a8d3f781e2b23d211fb49fff911fa6216d"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/03-choose-plan-type.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-open-2853x2007/03-choose-plan-type.thumb.webp",
+      "bytes": 21004,
+      "sha256": "b55bbbbd029cedc45d3ccd3481598b32b549b30b0b1bed7cca3ad19d21116a58"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/04-cart-and-payment.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-open-2853x2007/04-cart-and-payment.png",
+      "bytes": 1056109,
+      "sha256": "5f23d22d30292b5f0c31e6dd16ee8ace6da9aa36eccb507f23d9a445e83c258f"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/04-cart-and-payment.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-open-2853x2007/04-cart-and-payment.thumb.webp",
+      "bytes": 18134,
+      "sha256": "df3c71c20d52910016515ca37c8be5de9e3b9a5cc5917299a6a6dead7371db45"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/05-after-paying.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-open-2853x2007/05-after-paying.png",
+      "bytes": 1029660,
+      "sha256": "b1a4f376549184ea4f2d400f12c5c6356bef5f28af3cca9df62cfe61727b18fa"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/05-after-paying.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-open-2853x2007/05-after-paying.thumb.webp",
+      "bytes": 22098,
+      "sha256": "84f562fab2752eeafa29a00d483723454bf3eefe41a8391e8a8366325ebca1c8"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/06-my-esims.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-open-2853x2007/06-my-esims.png",
+      "bytes": 838353,
+      "sha256": "f1edd885289d9f7af9d582cab9895c75c8993db6caeb3783a1df0ac3f7cc4fa0"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/06-my-esims.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-open-2853x2007/06-my-esims.thumb.webp",
+      "bytes": 19840,
+      "sha256": "01707966e4b69b44d4e78f1dfb6afd6e9450d74e3fe5507551af1a5ec4d19a8e"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/07-esim-details.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-open-2853x2007/07-esim-details.png",
+      "bytes": 1110876,
+      "sha256": "32ca6a0b65de5bcb712aca8e78be28c863e2e60965f6b47073f23210ab335106"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/07-esim-details.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-open-2853x2007/07-esim-details.thumb.webp",
+      "bytes": 19358,
+      "sha256": "e93bc795a4c9ced91c88bf00b3a1fa16eb783132e8ba1f72398e245595f3fcb3"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/08-support.png",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-open-2853x2007/08-support.png",
+      "bytes": 1475685,
+      "sha256": "e0744d50a86a1d66e0ae9ca02e7eb0a18db056b28a881870a2676ae2f901b95a"
+    },
+    {
+      "path": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/08-support.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/apple/screenshots/iphone-duo-open-2853x2007/08-support.thumb.webp",
+      "bytes": 18934,
+      "sha256": "469e7c7f83675da73dc2068ddcf48dd01bc3fe96e06b6bc2a3916a77a5132325"
+    },
+    {
+      "path": "app-v5/delivery.json",
+      "url": "https://brand.openline.com/app-v5/delivery.json",
+      "bytes": 38741,
+      "sha256": "0f03f78068ee30764076f3d9fa68c4ef369f9ea0550d88106604f4b3b89a6059"
+    },
+    {
+      "path": "app-v5/downloads/STORE-DELIVERY-2.0.md",
+      "url": "https://brand.openline.com/app-v5/downloads/STORE-DELIVERY-2.0.md",
+      "bytes": 14264,
+      "sha256": "16709298f2ade288843c3350a4f5f428859fa81bd7b276442028d35d3e578b41"
+    },
+    {
+      "path": "app-v5/downloads/openline-2.0-store-delivery.zip",
+      "url": "https://brand.openline.com/app-v5/downloads/openline-2.0-store-delivery.zip",
+      "bytes": 59022689,
+      "sha256": "d39aa83ab3e47c187c2b85f048e5534b41ccb541c8fdddb489634eeb0764ac86"
+    },
+    {
+      "path": "app-v5/google/graphics/alternates/feature-graphic-light-1024x500.png",
+      "url": "https://brand.openline.com/app-v5/google/graphics/alternates/feature-graphic-light-1024x500.png",
+      "bytes": 183608,
+      "sha256": "ed4b3a7a0c94fb4bd1469a07856399f209f701dc2af65c8f1251605a0152b76c"
+    },
+    {
+      "path": "app-v5/google/graphics/alternates/feature-graphic-light-1024x500.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/graphics/alternates/feature-graphic-light-1024x500.thumb.webp",
+      "bytes": 16038,
+      "sha256": "6eae7f6bad7b92607955235165afbeb53b543523ee2f1ab8e59b6e65d0873032"
+    },
+    {
+      "path": "app-v5/google/graphics/app-icon-512.png",
+      "url": "https://brand.openline.com/app-v5/google/graphics/app-icon-512.png",
+      "bytes": 7498,
+      "sha256": "1ead9583d389228fc15d128864ae8d9fa889bb8711f7d5dd33183c961855b496"
+    },
+    {
+      "path": "app-v5/google/graphics/app-icon-512.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/graphics/app-icon-512.thumb.webp",
+      "bytes": 2764,
+      "sha256": "7640895fe91bf8dac0292bf2ffd90780a9f8cffc6b765ead96f65e9e8471fa1c"
+    },
+    {
+      "path": "app-v5/google/graphics/feature-graphic-1024x500.png",
+      "url": "https://brand.openline.com/app-v5/google/graphics/feature-graphic-1024x500.png",
+      "bytes": 180296,
+      "sha256": "2ac0a9ae4a45a22db2e08a8eb9aa62f2ad80d1a3b59182f0c01648ec3a2ff77f"
+    },
+    {
+      "path": "app-v5/google/graphics/feature-graphic-1024x500.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/graphics/feature-graphic-1024x500.thumb.webp",
+      "bytes": 18154,
+      "sha256": "30358cef111527495077a6f07b8be4a12cc982dd12e9dacb935b5fad8091f042"
+    },
+    {
+      "path": "app-v5/google/screenshots/phone-1080x2340/01-explore-countries.png",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/phone-1080x2340/01-explore-countries.png",
+      "bytes": 343066,
+      "sha256": "105bdcc4a8d543da71629eeab1c8d8764bb05aa77131d71bdb75aaeb3c380620"
+    },
+    {
+      "path": "app-v5/google/screenshots/phone-1080x2340/01-explore-countries.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/phone-1080x2340/01-explore-countries.thumb.webp",
+      "bytes": 14868,
+      "sha256": "d215cee9d6397b9a6a1c62baba567f2160d67503c44c7fa7e65678fe9847baba"
+    },
+    {
+      "path": "app-v5/google/screenshots/phone-1080x2340/02-choose-plan-type.png",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/phone-1080x2340/02-choose-plan-type.png",
+      "bytes": 303305,
+      "sha256": "0ae32534822b0f42cbb8ed9cb98ba2d4a8f20aa9ae54e4ff87dd4a4c79be1d56"
+    },
+    {
+      "path": "app-v5/google/screenshots/phone-1080x2340/02-choose-plan-type.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/phone-1080x2340/02-choose-plan-type.thumb.webp",
+      "bytes": 13718,
+      "sha256": "9b5bf2849169221e705acc2ee8f95a1cedca0349837a1568a28e02113b87a8ff"
+    },
+    {
+      "path": "app-v5/google/screenshots/phone-1080x2340/03-pick-your-data.png",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/phone-1080x2340/03-pick-your-data.png",
+      "bytes": 329693,
+      "sha256": "1b2927da9f76072541c29146fdeb633653156b9ca04b801a77bd809519074362"
+    },
+    {
+      "path": "app-v5/google/screenshots/phone-1080x2340/03-pick-your-data.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/phone-1080x2340/03-pick-your-data.thumb.webp",
+      "bytes": 14570,
+      "sha256": "2c593dd74769b1221fd3073d71316422e76f0e48bf931e60803ea5f4309839c1"
+    },
+    {
+      "path": "app-v5/google/screenshots/phone-1080x2340/04-pay-your-way.png",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/phone-1080x2340/04-pay-your-way.png",
+      "bytes": 350191,
+      "sha256": "49800e826b6d88452d74f1c6eb6d6f6c27f057403c0dd5a6029bbd49bcdc96e1"
+    },
+    {
+      "path": "app-v5/google/screenshots/phone-1080x2340/04-pay-your-way.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/phone-1080x2340/04-pay-your-way.thumb.webp",
+      "bytes": 16202,
+      "sha256": "bcc4d8c298859296f028734289121d2e02d5030fe51dae73db04b2997a8a0479"
+    },
+    {
+      "path": "app-v5/google/screenshots/phone-1080x2340/05-activation-timing.png",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/phone-1080x2340/05-activation-timing.png",
+      "bytes": 357770,
+      "sha256": "4c917a8e86d60154865e0de36a5f44c39ac52c65eec3fc325306e659217695ee"
+    },
+    {
+      "path": "app-v5/google/screenshots/phone-1080x2340/05-activation-timing.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/phone-1080x2340/05-activation-timing.thumb.webp",
+      "bytes": 15872,
+      "sha256": "f81fdb38e072375ce305acd230640f921da8b3782a8e9acbbc47b9d5f1b723dc"
+    },
+    {
+      "path": "app-v5/google/screenshots/phone-1080x2340/06-install-esim.png",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/phone-1080x2340/06-install-esim.png",
+      "bytes": 259664,
+      "sha256": "9a46551ecb01b31584802a8c3c5b48a4e66d522a15e82a1a4179e3d83f62ee4e"
+    },
+    {
+      "path": "app-v5/google/screenshots/phone-1080x2340/06-install-esim.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/phone-1080x2340/06-install-esim.thumb.webp",
+      "bytes": 15002,
+      "sha256": "b54831bbae7328cec1838f250d19e5fbee5f90214cabee0b6ff927d3ee79a13b"
+    },
+    {
+      "path": "app-v5/google/screenshots/phone-1080x2340/07-track-your-data.png",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/phone-1080x2340/07-track-your-data.png",
+      "bytes": 338105,
+      "sha256": "1ad8359dc39b96ec3981cbcb4e4f4abe49d988950bcc5de92ae1337643cfc456"
+    },
+    {
+      "path": "app-v5/google/screenshots/phone-1080x2340/07-track-your-data.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/phone-1080x2340/07-track-your-data.thumb.webp",
+      "bytes": 14904,
+      "sha256": "376b8ceb094f8830c3c28171d377bbf11f0d4cdc3df94054089424cb0ba54bbc"
+    },
+    {
+      "path": "app-v5/google/screenshots/phone-1080x2340/08-support-with-gary.png",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/phone-1080x2340/08-support-with-gary.png",
+      "bytes": 195862,
+      "sha256": "b6979c9900ff57ead9d560ade4055e303cdecfa20dfd7fde678d90c37e56b16f"
+    },
+    {
+      "path": "app-v5/google/screenshots/phone-1080x2340/08-support-with-gary.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/phone-1080x2340/08-support-with-gary.thumb.webp",
+      "bytes": 8602,
+      "sha256": "a3a22854ff6264c2dd627fa5be119735897f1285f3b851787f9c0d30803b50ea"
+    },
+    {
+      "path": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/01-home.png",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/01-home.png",
+      "bytes": 217811,
+      "sha256": "299745a329ce55a4e08e4726aa1e553f8ccc2dd6b6509f2674f0602047edbb82"
+    },
+    {
+      "path": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/01-home.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/01-home.thumb.webp",
+      "bytes": 15250,
+      "sha256": "69a0d65e403c8ed8c035ed221e4323c55775ec0d64ffc3d865b5cb67cd2a4f70"
+    },
+    {
+      "path": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/02-explore.png",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/02-explore.png",
+      "bytes": 211857,
+      "sha256": "56642e3c3e0ad175d0e0e49ef516ce0d93d585b1b03baa966f33d932f6909fd7"
+    },
+    {
+      "path": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/02-explore.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/02-explore.thumb.webp",
+      "bytes": 14220,
+      "sha256": "d8a181e7fb97dec9a8e1f0031baec98d29b2a070c2a28b5230409f0762dd9807"
+    },
+    {
+      "path": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/03-choose-plan-type.png",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/03-choose-plan-type.png",
+      "bytes": 195608,
+      "sha256": "6fae81de1687b84e51140ce26ee1aaec4a818ffb1df0076758a45195bf282fef"
+    },
+    {
+      "path": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/03-choose-plan-type.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/03-choose-plan-type.thumb.webp",
+      "bytes": 14674,
+      "sha256": "6cbc9ea533d288e0aa7fb33793fe69cd01ba666af985e574c5e825498accdb15"
+    },
+    {
+      "path": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/04-cart-and-payment.png",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/04-cart-and-payment.png",
+      "bytes": 184069,
+      "sha256": "80c10287442f0cdf76435e4b02b1dad30486115eb14813fa09f63a8015766a45"
+    },
+    {
+      "path": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/04-cart-and-payment.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/04-cart-and-payment.thumb.webp",
+      "bytes": 11996,
+      "sha256": "143fa146c9175d3214fc0dda1fd95be26bc92b8beffcfe74a61cbeba968b65b0"
+    },
+    {
+      "path": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/05-after-paying.png",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/05-after-paying.png",
+      "bytes": 208839,
+      "sha256": "82ce1bdb1910150418a874ea5dea8fd41d211f14421aa3a30b12e21333c994b9"
+    },
+    {
+      "path": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/05-after-paying.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/05-after-paying.thumb.webp",
+      "bytes": 15798,
+      "sha256": "35b9eb5109de86e348dff9657fda65cb6dc8018b981c64366938c79dd04b90ac"
+    },
+    {
+      "path": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/06-my-esims.png",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/06-my-esims.png",
+      "bytes": 181069,
+      "sha256": "fdc3c1ec975cd82fb91e5c15ee02e2662234a09af221a411eb253e179f995f88"
+    },
+    {
+      "path": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/06-my-esims.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/06-my-esims.thumb.webp",
+      "bytes": 14192,
+      "sha256": "500925d0ba2d83779d498edd6bc5a26baa5563ff6a0d96f06a5d23d21e87b08b"
+    },
+    {
+      "path": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/07-esim-details.png",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/07-esim-details.png",
+      "bytes": 219057,
+      "sha256": "7b3921aae863d6dc8f2ec6f446c5814a41c2dfeb08affbc18387ecde58f86d3d"
+    },
+    {
+      "path": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/07-esim-details.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/07-esim-details.thumb.webp",
+      "bytes": 15122,
+      "sha256": "88fcd78dc4f23962d591da625f637cf432f959abd455af28d98e40931d0e25d7"
+    },
+    {
+      "path": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/08-support.png",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/08-support.png",
+      "bytes": 196654,
+      "sha256": "94d4319402fbd47545a8c6cfd126ba36fe61a002bab0a5200c6a2649631cecd0"
+    },
+    {
+      "path": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/08-support.thumb.webp",
+      "url": "https://brand.openline.com/app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/08-support.thumb.webp",
+      "bytes": 13386,
+      "sha256": "d0d60fd9e7ab584e4c1a62c34ae63d42c07fdaf1eefe1a74fa9a2fc0591a76bb"
     }
   ],
   "total_bytes": 3098935830
