@@ -1,6 +1,6 @@
 {
- "version": "2.0",
- "date": "21 December 2026",
+ "version": "2.1",
+ "date": "22 December 2026",
  "apple": {
   "listing": {
    "name": "Openline: Travel eSIM Plans",
@@ -41,7 +41,7 @@
       "thumb": "app-v5/apple/graphics/header.thumb.webp",
       "width": 3840,
       "height": 1646,
-      "bytes": 911095,
+      "bytes": 923992,
       "name": "header.png",
       "alternate": false
      },
@@ -50,7 +50,7 @@
       "thumb": "app-v5/apple/graphics/alternates/header-light.thumb.webp",
       "width": 3840,
       "height": 1646,
-      "bytes": 894877,
+      "bytes": 911307,
       "name": "header-light.png",
       "alternate": true
      }
@@ -68,7 +68,7 @@
       "thumb": "app-v5/apple/graphics/search.thumb.webp",
       "width": 3840,
       "height": 2560,
-      "bytes": 1046482,
+      "bytes": 1155254,
       "name": "search.png",
       "alternate": false
      },
@@ -77,7 +77,7 @@
       "thumb": "app-v5/apple/graphics/alternates/search-light.thumb.webp",
       "width": 3840,
       "height": 2560,
-      "bytes": 1031454,
+      "bytes": 1140624,
       "name": "search-light.png",
       "alternate": true
      }
@@ -95,7 +95,7 @@
       "thumb": "app-v5/apple/graphics/universal.thumb.webp",
       "width": 5244,
       "height": 2950,
-      "bytes": 1934454,
+      "bytes": 2076627,
       "name": "universal.png",
       "alternate": false
      },
@@ -104,7 +104,7 @@
       "thumb": "app-v5/apple/graphics/alternates/universal-light.thumb.webp",
       "width": 5244,
       "height": 2950,
-      "bytes": 1906182,
+      "bytes": 2048332,
       "name": "universal-light.png",
       "alternate": true
      }
@@ -122,7 +122,7 @@
       "thumb": "app-v5/apple/graphics/search-1920.thumb.webp",
       "width": 1920,
       "height": 1280,
-      "bytes": 542444,
+      "bytes": 549925,
       "name": "search-1920.png",
       "alternate": false
      },
@@ -131,7 +131,7 @@
       "thumb": "app-v5/apple/graphics/alternates/search-1920-light.thumb.webp",
       "width": 1920,
       "height": 1280,
-      "bytes": 542693,
+      "bytes": 550487,
       "name": "search-1920-light.png",
       "alternate": true
      }
@@ -149,82 +149,102 @@
     "dir": "iphone-6.9in-1320x2868",
     "files": [
      {
-      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/01-explore-countries.png",
-      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/01-explore-countries.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/01-your-trips.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/01-your-trips.thumb.webp",
       "width": 1320,
       "height": 2868,
-      "bytes": 973742,
-      "name": "01-explore-countries.png",
+      "bytes": 784172,
+      "name": "01-your-trips.png",
+      "title": "Your trips (Home)",
+      "alt": "Openline app: your trips (home)."
+     },
+     {
+      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/02-explore-countries.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/02-explore-countries.thumb.webp",
+      "width": 1320,
+      "height": 2868,
+      "bytes": 786142,
+      "name": "02-explore-countries.png",
       "title": "Explore countries",
       "alt": "Openline app: explore countries."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/02-choose-plan-type.png",
-      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/02-choose-plan-type.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/03-choose-plan-type.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/03-choose-plan-type.thumb.webp",
       "width": 1320,
       "height": 2868,
-      "bytes": 941066,
-      "name": "02-choose-plan-type.png",
+      "bytes": 697414,
+      "name": "03-choose-plan-type.png",
       "title": "Choose a plan type",
       "alt": "Openline app: choose a plan type."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/03-pick-your-data.png",
-      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/03-pick-your-data.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/04-pick-your-data.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/04-pick-your-data.thumb.webp",
       "width": 1320,
       "height": 2868,
-      "bytes": 1101177,
-      "name": "03-pick-your-data.png",
+      "bytes": 829924,
+      "name": "04-pick-your-data.png",
       "title": "Pick your data",
       "alt": "Openline app: pick your data."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/04-pay-your-way.png",
-      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/04-pay-your-way.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/05-pay-your-way.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/05-pay-your-way.thumb.webp",
       "width": 1320,
       "height": 2868,
-      "bytes": 1113615,
-      "name": "04-pay-your-way.png",
+      "bytes": 840485,
+      "name": "05-pay-your-way.png",
       "title": "Pay your way",
       "alt": "Openline app: pay your way."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/05-activation-timing.png",
-      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/05-activation-timing.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/06-activation-timing.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/06-activation-timing.thumb.webp",
       "width": 1320,
       "height": 2868,
-      "bytes": 1148137,
-      "name": "05-activation-timing.png",
+      "bytes": 751711,
+      "name": "06-activation-timing.png",
       "title": "Activation timing",
       "alt": "Openline app: activation timing."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/06-install-esim.png",
-      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/06-install-esim.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/07-install-esim.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/07-install-esim.thumb.webp",
       "width": 1320,
       "height": 2868,
-      "bytes": 742503,
-      "name": "06-install-esim.png",
+      "bytes": 555224,
+      "name": "07-install-esim.png",
       "title": "Install your eSIM",
       "alt": "Openline app: install your esim."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/07-track-your-data.png",
-      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/07-track-your-data.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/08-track-your-data.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/08-track-your-data.thumb.webp",
       "width": 1320,
       "height": 2868,
-      "bytes": 1204892,
-      "name": "07-track-your-data.png",
+      "bytes": 828467,
+      "name": "08-track-your-data.png",
       "title": "Track your data",
       "alt": "Openline app: track your data."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/08-support-with-gary.png",
-      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/08-support-with-gary.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/09-your-esims.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/09-your-esims.thumb.webp",
       "width": 1320,
       "height": 2868,
-      "bytes": 1083191,
-      "name": "08-support-with-gary.png",
+      "bytes": 801382,
+      "name": "09-your-esims.png",
+      "title": "Your eSIMs",
+      "alt": "Openline app: your esims."
+     },
+     {
+      "file": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/10-support-with-gary.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.9in-1320x2868/10-support-with-gary.thumb.webp",
+      "width": 1320,
+      "height": 2868,
+      "bytes": 784246,
+      "name": "10-support-with-gary.png",
       "title": "Support with Gary",
       "alt": "Openline app: support with gary."
      }
@@ -240,82 +260,102 @@
     "dir": "iphone-6.3in-1206x2622",
     "files": [
      {
-      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/01-explore-countries.png",
-      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/01-explore-countries.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/01-your-trips.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/01-your-trips.thumb.webp",
       "width": 1206,
       "height": 2622,
-      "bytes": 870386,
-      "name": "01-explore-countries.png",
+      "bytes": 736287,
+      "name": "01-your-trips.png",
+      "title": "Your trips (Home)",
+      "alt": "Openline app: your trips (home)."
+     },
+     {
+      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/02-explore-countries.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/02-explore-countries.thumb.webp",
+      "width": 1206,
+      "height": 2622,
+      "bytes": 649279,
+      "name": "02-explore-countries.png",
       "title": "Explore countries",
       "alt": "Openline app: explore countries."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/02-choose-plan-type.png",
-      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/02-choose-plan-type.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/03-choose-plan-type.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/03-choose-plan-type.thumb.webp",
       "width": 1206,
       "height": 2622,
-      "bytes": 844857,
-      "name": "02-choose-plan-type.png",
+      "bytes": 632113,
+      "name": "03-choose-plan-type.png",
       "title": "Choose a plan type",
       "alt": "Openline app: choose a plan type."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/03-pick-your-data.png",
-      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/03-pick-your-data.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/04-pick-your-data.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/04-pick-your-data.thumb.webp",
       "width": 1206,
       "height": 2622,
-      "bytes": 983208,
-      "name": "03-pick-your-data.png",
+      "bytes": 734752,
+      "name": "04-pick-your-data.png",
       "title": "Pick your data",
       "alt": "Openline app: pick your data."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/04-pay-your-way.png",
-      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/04-pay-your-way.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/05-pay-your-way.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/05-pay-your-way.thumb.webp",
       "width": 1206,
       "height": 2622,
-      "bytes": 993814,
-      "name": "04-pay-your-way.png",
+      "bytes": 796598,
+      "name": "05-pay-your-way.png",
       "title": "Pay your way",
       "alt": "Openline app: pay your way."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/05-activation-timing.png",
-      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/05-activation-timing.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/06-activation-timing.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/06-activation-timing.thumb.webp",
       "width": 1206,
       "height": 2622,
-      "bytes": 1031276,
-      "name": "05-activation-timing.png",
+      "bytes": 721567,
+      "name": "06-activation-timing.png",
       "title": "Activation timing",
       "alt": "Openline app: activation timing."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/06-install-esim.png",
-      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/06-install-esim.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/07-install-esim.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/07-install-esim.thumb.webp",
       "width": 1206,
       "height": 2622,
-      "bytes": 673125,
-      "name": "06-install-esim.png",
+      "bytes": 466011,
+      "name": "07-install-esim.png",
       "title": "Install your eSIM",
       "alt": "Openline app: install your esim."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/07-track-your-data.png",
-      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/07-track-your-data.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/08-track-your-data.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/08-track-your-data.thumb.webp",
       "width": 1206,
       "height": 2622,
-      "bytes": 1078262,
-      "name": "07-track-your-data.png",
+      "bytes": 829930,
+      "name": "08-track-your-data.png",
       "title": "Track your data",
       "alt": "Openline app: track your data."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/08-support-with-gary.png",
-      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/08-support-with-gary.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/09-your-esims.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/09-your-esims.thumb.webp",
       "width": 1206,
       "height": 2622,
-      "bytes": 962384,
-      "name": "08-support-with-gary.png",
+      "bytes": 750626,
+      "name": "09-your-esims.png",
+      "title": "Your eSIMs",
+      "alt": "Openline app: your esims."
+     },
+     {
+      "file": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/10-support-with-gary.png",
+      "thumb": "app-v5/apple/screenshots/iphone-6.3in-1206x2622/10-support-with-gary.thumb.webp",
+      "width": 1206,
+      "height": 2622,
+      "bytes": 816986,
+      "name": "10-support-with-gary.png",
       "title": "Support with Gary",
       "alt": "Openline app: support with gary."
      }
@@ -335,7 +375,7 @@
       "thumb": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/01-home.thumb.webp",
       "width": 2853,
       "height": 2007,
-      "bytes": 1235435,
+      "bytes": 1314868,
       "name": "01-home.png",
       "title": "Home",
       "alt": "Openline app on an open iPhone Duo: home."
@@ -345,7 +385,7 @@
       "thumb": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/02-explore.thumb.webp",
       "width": 2853,
       "height": 2007,
-      "bytes": 1011719,
+      "bytes": 1070629,
       "name": "02-explore.png",
       "title": "Explore",
       "alt": "Openline app on an open iPhone Duo: explore."
@@ -355,7 +395,7 @@
       "thumb": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/03-choose-plan-type.thumb.webp",
       "width": 2853,
       "height": 2007,
-      "bytes": 1097772,
+      "bytes": 1152470,
       "name": "03-choose-plan-type.png",
       "title": "Choose a plan type",
       "alt": "Openline app on an open iPhone Duo: choose a plan type."
@@ -365,7 +405,7 @@
       "thumb": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/04-cart-and-payment.thumb.webp",
       "width": 2853,
       "height": 2007,
-      "bytes": 1056109,
+      "bytes": 1111901,
       "name": "04-cart-and-payment.png",
       "title": "Cart and payment",
       "alt": "Openline app on an open iPhone Duo: cart and payment."
@@ -375,7 +415,7 @@
       "thumb": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/05-after-paying.thumb.webp",
       "width": 2853,
       "height": 2007,
-      "bytes": 1029660,
+      "bytes": 1133434,
       "name": "05-after-paying.png",
       "title": "After paying",
       "alt": "Openline app on an open iPhone Duo: after paying."
@@ -385,7 +425,7 @@
       "thumb": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/06-my-esims.thumb.webp",
       "width": 2853,
       "height": 2007,
-      "bytes": 838353,
+      "bytes": 893023,
       "name": "06-my-esims.png",
       "title": "My eSIMs",
       "alt": "Openline app on an open iPhone Duo: my esims."
@@ -395,7 +435,7 @@
       "thumb": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/07-esim-details.thumb.webp",
       "width": 2853,
       "height": 2007,
-      "bytes": 1110876,
+      "bytes": 1172945,
       "name": "07-esim-details.png",
       "title": "eSIM details",
       "alt": "Openline app on an open iPhone Duo: esim details."
@@ -405,7 +445,7 @@
       "thumb": "app-v5/apple/screenshots/iphone-duo-open-2853x2007/08-support.thumb.webp",
       "width": 2853,
       "height": 2007,
-      "bytes": 1475685,
+      "bytes": 1514739,
       "name": "08-support.png",
       "title": "Support",
       "alt": "Openline app on an open iPhone Duo: support."
@@ -422,82 +462,102 @@
     "dir": "iphone-duo-closed-1398x2034",
     "files": [
      {
-      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/01-explore-countries.png",
-      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/01-explore-countries.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/01-your-trips.png",
+      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/01-your-trips.thumb.webp",
       "width": 1398,
       "height": 2034,
-      "bytes": 519529,
-      "name": "01-explore-countries.png",
+      "bytes": 639098,
+      "name": "01-your-trips.png",
+      "title": "Your trips (Home)",
+      "alt": "Openline app on a closed iPhone Duo: your trips (home)."
+     },
+     {
+      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/02-explore-countries.png",
+      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/02-explore-countries.thumb.webp",
+      "width": 1398,
+      "height": 2034,
+      "bytes": 529292,
+      "name": "02-explore-countries.png",
       "title": "Explore countries",
       "alt": "Openline app on a closed iPhone Duo: explore countries."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/02-choose-plan-type.png",
-      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/02-choose-plan-type.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/03-choose-plan-type.png",
+      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/03-choose-plan-type.thumb.webp",
       "width": 1398,
       "height": 2034,
-      "bytes": 590831,
-      "name": "02-choose-plan-type.png",
+      "bytes": 608302,
+      "name": "03-choose-plan-type.png",
       "title": "Choose a plan type",
       "alt": "Openline app on a closed iPhone Duo: choose a plan type."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/03-pick-your-data.png",
-      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/03-pick-your-data.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/04-pick-your-data.png",
+      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/04-pick-your-data.thumb.webp",
       "width": 1398,
       "height": 2034,
-      "bytes": 601812,
-      "name": "03-pick-your-data.png",
+      "bytes": 613905,
+      "name": "04-pick-your-data.png",
       "title": "Pick your data",
       "alt": "Openline app on a closed iPhone Duo: pick your data."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/04-pay-your-way.png",
-      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/04-pay-your-way.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/05-pay-your-way.png",
+      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/05-pay-your-way.thumb.webp",
       "width": 1398,
       "height": 2034,
-      "bytes": 559182,
-      "name": "04-pay-your-way.png",
+      "bytes": 604698,
+      "name": "05-pay-your-way.png",
       "title": "Pay your way",
       "alt": "Openline app on a closed iPhone Duo: pay your way."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/05-activation-timing.png",
-      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/05-activation-timing.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/06-activation-timing.png",
+      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/06-activation-timing.thumb.webp",
       "width": 1398,
       "height": 2034,
-      "bytes": 560555,
-      "name": "05-activation-timing.png",
+      "bytes": 580684,
+      "name": "06-activation-timing.png",
       "title": "Activation timing",
       "alt": "Openline app on a closed iPhone Duo: activation timing."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/06-install-esim.png",
-      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/06-install-esim.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/07-install-esim.png",
+      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/07-install-esim.thumb.webp",
       "width": 1398,
       "height": 2034,
-      "bytes": 425061,
-      "name": "06-install-esim.png",
+      "bytes": 440022,
+      "name": "07-install-esim.png",
       "title": "Install your eSIM",
       "alt": "Openline app on a closed iPhone Duo: install your esim."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/07-track-your-data.png",
-      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/07-track-your-data.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/08-track-your-data.png",
+      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/08-track-your-data.thumb.webp",
       "width": 1398,
       "height": 2034,
-      "bytes": 588649,
-      "name": "07-track-your-data.png",
+      "bytes": 652975,
+      "name": "08-track-your-data.png",
       "title": "Track your data",
       "alt": "Openline app on a closed iPhone Duo: track your data."
      },
      {
-      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/08-support-with-gary.png",
-      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/08-support-with-gary.thumb.webp",
+      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/09-your-esims.png",
+      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/09-your-esims.thumb.webp",
       "width": 1398,
       "height": 2034,
-      "bytes": 743354,
-      "name": "08-support-with-gary.png",
+      "bytes": 617631,
+      "name": "09-your-esims.png",
+      "title": "Your eSIMs",
+      "alt": "Openline app on a closed iPhone Duo: your esims."
+     },
+     {
+      "file": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/10-support-with-gary.png",
+      "thumb": "app-v5/apple/screenshots/iphone-duo-closed-1398x2034/10-support-with-gary.thumb.webp",
+      "width": 1398,
+      "height": 2034,
+      "bytes": 759220,
+      "name": "10-support-with-gary.png",
       "title": "Support with Gary",
       "alt": "Openline app on a closed iPhone Duo: support with gary."
      }
@@ -517,7 +577,7 @@
       "thumb": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/01-home.thumb.webp",
       "width": 2752,
       "height": 2064,
-      "bytes": 1150535,
+      "bytes": 1190783,
       "name": "01-home.png",
       "title": "Home",
       "alt": "Openline app on a tablet: home."
@@ -527,7 +587,7 @@
       "thumb": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/02-explore.thumb.webp",
       "width": 2752,
       "height": 2064,
-      "bytes": 969731,
+      "bytes": 992131,
       "name": "02-explore.png",
       "title": "Explore",
       "alt": "Openline app on a tablet: explore."
@@ -537,7 +597,7 @@
       "thumb": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/03-choose-plan-type.thumb.webp",
       "width": 2752,
       "height": 2064,
-      "bytes": 1119084,
+      "bytes": 1142514,
       "name": "03-choose-plan-type.png",
       "title": "Choose a plan type",
       "alt": "Openline app on a tablet: choose a plan type."
@@ -547,7 +607,7 @@
       "thumb": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/04-cart-and-payment.thumb.webp",
       "width": 2752,
       "height": 2064,
-      "bytes": 1103777,
+      "bytes": 1129560,
       "name": "04-cart-and-payment.png",
       "title": "Cart and payment",
       "alt": "Openline app on a tablet: cart and payment."
@@ -557,7 +617,7 @@
       "thumb": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/05-after-paying.thumb.webp",
       "width": 2752,
       "height": 2064,
-      "bytes": 1075243,
+      "bytes": 1074477,
       "name": "05-after-paying.png",
       "title": "After paying",
       "alt": "Openline app on a tablet: after paying."
@@ -567,7 +627,7 @@
       "thumb": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/06-my-esims.thumb.webp",
       "width": 2752,
       "height": 2064,
-      "bytes": 932104,
+      "bytes": 932889,
       "name": "06-my-esims.png",
       "title": "My eSIMs",
       "alt": "Openline app on a tablet: my esims."
@@ -577,7 +637,7 @@
       "thumb": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/07-esim-details.thumb.webp",
       "width": 2752,
       "height": 2064,
-      "bytes": 1101488,
+      "bytes": 1122600,
       "name": "07-esim-details.png",
       "title": "eSIM details",
       "alt": "Openline app on a tablet: esim details."
@@ -587,7 +647,7 @@
       "thumb": "app-v5/apple/screenshots/ipad-13in-landscape-2752x2064/08-support.thumb.webp",
       "width": 2752,
       "height": 2064,
-      "bytes": 1188000,
+      "bytes": 1204373,
       "name": "08-support.png",
       "title": "Support",
       "alt": "Openline app on a tablet: support."
@@ -608,7 +668,7 @@
       "thumb": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/01-home.thumb.webp",
       "width": 2064,
       "height": 2752,
-      "bytes": 1069022,
+      "bytes": 1141258,
       "name": "01-home.png",
       "title": "Home",
       "alt": "Openline app on a tablet: home."
@@ -618,7 +678,7 @@
       "thumb": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/02-explore.thumb.webp",
       "width": 2064,
       "height": 2752,
-      "bytes": 950964,
+      "bytes": 1015743,
       "name": "02-explore.png",
       "title": "Explore",
       "alt": "Openline app on a tablet: explore."
@@ -628,7 +688,7 @@
       "thumb": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/03-choose-plan-type.thumb.webp",
       "width": 2064,
       "height": 2752,
-      "bytes": 1066248,
+      "bytes": 1128471,
       "name": "03-choose-plan-type.png",
       "title": "Choose a plan type",
       "alt": "Openline app on a tablet: choose a plan type."
@@ -638,7 +698,7 @@
       "thumb": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/04-cart-and-payment.thumb.webp",
       "width": 2064,
       "height": 2752,
-      "bytes": 937404,
+      "bytes": 996160,
       "name": "04-cart-and-payment.png",
       "title": "Cart and payment",
       "alt": "Openline app on a tablet: cart and payment."
@@ -648,7 +708,7 @@
       "thumb": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/05-after-paying.thumb.webp",
       "width": 2064,
       "height": 2752,
-      "bytes": 943480,
+      "bytes": 973729,
       "name": "05-after-paying.png",
       "title": "After paying",
       "alt": "Openline app on a tablet: after paying."
@@ -658,7 +718,7 @@
       "thumb": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/06-my-esims.thumb.webp",
       "width": 2064,
       "height": 2752,
-      "bytes": 865227,
+      "bytes": 895570,
       "name": "06-my-esims.png",
       "title": "My eSIMs",
       "alt": "Openline app on a tablet: my esims."
@@ -668,7 +728,7 @@
       "thumb": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/07-esim-details.thumb.webp",
       "width": 2064,
       "height": 2752,
-      "bytes": 998553,
+      "bytes": 1054951,
       "name": "07-esim-details.png",
       "title": "eSIM details",
       "alt": "Openline app on a tablet: esim details."
@@ -678,7 +738,7 @@
       "thumb": "app-v5/apple/screenshots/ipad-13in-portrait-2064x2752/08-support.thumb.webp",
       "width": 2064,
       "height": 2752,
-      "bytes": 1042166,
+      "bytes": 1072413,
       "name": "08-support.png",
       "title": "Support",
       "alt": "Openline app on a tablet: support."
@@ -691,7 +751,7 @@
   "listing": {
    "name": "Openline: Travel eSIM Data",
    "shortDescription": "Travel eSIM data for 190+ countries. Install in minutes. 24/7 live chat help.",
-   "description": "Heading abroad? Roaming charges from your home operator can catch you off guard. Openline gives you a separate travel eSIM for mobile data, so maps, messages and travel apps stay within reach.\n\nChoose Fixed usage for a set data allowance or Unlimited usage for the days you need, where available. Browse countries and regions, compare plans and review the validity, fair-use and usage terms before you pay. Your plan starts when you activate it, not when you buy.\n\nNEW IN OPENLINE 2.0\n- A redesigned app with a glass look and a floating tab bar.\n- Tablet layouts for large screens, with a sidebar and a list-and-detail view.\n- More ways to pay: Google Pay, cards, local payment methods and crypto.\n- Guided activation: when to activate, where to install and a reminder before you fly.\n- My eSIMs: check remaining data, top up, rename, organise in folders and replace a profile.\n- Help centre: chat with Gary, Openline's assistant, or talk to a person, 24/7.\n- Credits, invites, orders, receipts and invoices in one place.\n\nGetting started is simple. Before you travel, turn off data roaming on your home SIM to help avoid unexpected charges. Install your Openline eSIM with the QR code or manual details, on a private Wi-Fi network: airports and public Wi-Fi often block eSIM downloads. At your destination, select Openline for mobile data, turn on data roaming for Openline and turn off automatic mobile data switching where available, so your device uses Openline as intended.\n\nOn compatible dual-SIM Android devices, your home SIM can stay active for calls and SMS. Your home operator's charges may still apply for those services.\n\nOpenline works with compatible unlocked eSIM-capable Android devices. Check the phone compatibility screen before you buy.\n\nQuestions? Reach our team any time via 24/7 live chat in the app or at openline.com/contact.",
+   "description": "Heading abroad? Roaming charges from your home operator can catch you off guard. Openline gives you a separate travel eSIM for mobile data, so maps, messages and travel apps stay within reach.\n\nChoose Fixed usage for a set data allowance or Unlimited usage for the days you need, where available. Browse countries and regions, compare plans and review the validity, fair-use and usage terms before you pay. Your plan starts when you activate it, not when you buy.\n\nNEW IN OPENLINE 2.0\n- A redesigned app with Material 3 and a bottom navigation bar.\n- Tablet layouts for large screens, with a navigation rail and a list-and-detail view.\n- More ways to pay: Google Pay, cards, local payment methods and crypto.\n- Guided activation: when to activate, where to install and a reminder before you fly.\n- My eSIMs: check remaining data, top up, rename, organise in folders and replace a profile.\n- Help centre: chat with Gary, Openline's assistant, or talk to a person, 24/7.\n- Credits, invites, orders, receipts and invoices in one place.\n\nGetting started is simple. Before you travel, turn off data roaming on your home SIM to help avoid unexpected charges. Install your Openline eSIM with the QR code or manual details, on a private Wi-Fi network: airports and public Wi-Fi often block eSIM downloads. At your destination, select Openline for mobile data, turn on data roaming for Openline and turn off automatic mobile data switching where available, so your device uses Openline as intended.\n\nOn compatible dual-SIM Android devices, your home SIM can stay active for calls and SMS. Your home operator's charges may still apply for those services.\n\nOpenline works with compatible unlocked eSIM-capable Android devices. Check the phone compatibility screen before you buy.\n\nQuestions? Reach our team any time via 24/7 live chat in the app or at openline.com/contact.",
    "whatsNew": "Openline 2.0 is a new app.\n- Redesigned with Material 3 and a bottom navigation bar.\n- Tablet layouts for large screens.\n- More ways to pay, including Google Pay, cards, local payment methods and crypto.\n- Guided activation with timing advice, Wi-Fi guidance and an arrival reminder.\n- My eSIMs: remaining data, top up, folders, rename and replace profile.\n- Help centre with Gary and a person, 24/7.\n- Credits, invites, orders, receipts and invoices."
   },
   "graphics": [
@@ -725,7 +785,7 @@
       "thumb": "app-v5/google/graphics/feature-graphic-1024x500.thumb.webp",
       "width": 1024,
       "height": 500,
-      "bytes": 180296,
+      "bytes": 182473,
       "name": "feature-graphic-1024x500.png",
       "alternate": false
      },
@@ -734,7 +794,7 @@
       "thumb": "app-v5/google/graphics/alternates/feature-graphic-light-1024x500.thumb.webp",
       "width": 1024,
       "height": 500,
-      "bytes": 183608,
+      "bytes": 185882,
       "name": "feature-graphic-light-1024x500.png",
       "alternate": true
      }
@@ -748,65 +808,65 @@
     "status": "Upload",
     "when": "",
     "title": "Phone",
-    "spec": "1080 x 2340 px. 2 to 8 allowed, 8 delivered.",
+    "spec": "1080 x 2340 px. 2 to 8 allowed, 8 delivered. Opens on Home.",
     "dir": "phone-1080x2340",
     "files": [
      {
-      "file": "app-v5/google/screenshots/phone-1080x2340/01-explore-countries.png",
-      "thumb": "app-v5/google/screenshots/phone-1080x2340/01-explore-countries.thumb.webp",
+      "file": "app-v5/google/screenshots/phone-1080x2340/01-your-trips.png",
+      "thumb": "app-v5/google/screenshots/phone-1080x2340/01-your-trips.thumb.webp",
       "width": 1080,
       "height": 2340,
-      "bytes": 343066,
-      "name": "01-explore-countries.png",
+      "bytes": 148590,
+      "name": "01-your-trips.png",
+      "title": "Your trips (Home)",
+      "alt": "Openline Home screen showing an active Spain trip with data left, quick actions and saved eSIMs."
+     },
+     {
+      "file": "app-v5/google/screenshots/phone-1080x2340/02-explore-countries.png",
+      "thumb": "app-v5/google/screenshots/phone-1080x2340/02-explore-countries.thumb.webp",
+      "width": 1080,
+      "height": 2340,
+      "bytes": 142305,
+      "name": "02-explore-countries.png",
       "title": "Explore countries",
       "alt": "Openline Explore screen listing countries with local data, a regional plans shortcut and a search field."
      },
      {
-      "file": "app-v5/google/screenshots/phone-1080x2340/02-choose-plan-type.png",
-      "thumb": "app-v5/google/screenshots/phone-1080x2340/02-choose-plan-type.thumb.webp",
+      "file": "app-v5/google/screenshots/phone-1080x2340/03-choose-plan-type.png",
+      "thumb": "app-v5/google/screenshots/phone-1080x2340/03-choose-plan-type.thumb.webp",
       "width": 1080,
       "height": 2340,
-      "bytes": 303305,
-      "name": "02-choose-plan-type.png",
+      "bytes": 126934,
+      "name": "03-choose-plan-type.png",
       "title": "Choose a plan type",
       "alt": "Spain destination screen showing Fixed usage and Unlimited usage plan types, networks and coverage."
      },
      {
-      "file": "app-v5/google/screenshots/phone-1080x2340/03-pick-your-data.png",
-      "thumb": "app-v5/google/screenshots/phone-1080x2340/03-pick-your-data.thumb.webp",
+      "file": "app-v5/google/screenshots/phone-1080x2340/04-pick-your-data.png",
+      "thumb": "app-v5/google/screenshots/phone-1080x2340/04-pick-your-data.thumb.webp",
       "width": 1080,
       "height": 2340,
-      "bytes": 329693,
-      "name": "03-pick-your-data.png",
+      "bytes": 132713,
+      "name": "04-pick-your-data.png",
       "title": "Pick your data",
       "alt": "Pick your data screen with Fixed usage and Unlimited usage tabs, duration filters and data plan cards."
      },
      {
-      "file": "app-v5/google/screenshots/phone-1080x2340/04-pay-your-way.png",
-      "thumb": "app-v5/google/screenshots/phone-1080x2340/04-pay-your-way.thumb.webp",
+      "file": "app-v5/google/screenshots/phone-1080x2340/05-pay-your-way.png",
+      "thumb": "app-v5/google/screenshots/phone-1080x2340/05-pay-your-way.thumb.webp",
       "width": 1080,
       "height": 2340,
-      "bytes": 350191,
-      "name": "04-pay-your-way.png",
+      "bytes": 138511,
+      "name": "05-pay-your-way.png",
       "title": "Pay your way",
       "alt": "Payment screen with Google Pay, card, other ways to pay and crypto options and a Pay button."
-     },
-     {
-      "file": "app-v5/google/screenshots/phone-1080x2340/05-activation-timing.png",
-      "thumb": "app-v5/google/screenshots/phone-1080x2340/05-activation-timing.thumb.webp",
-      "width": 1080,
-      "height": 2340,
-      "bytes": 357770,
-      "name": "05-activation-timing.png",
-      "title": "Activation timing",
-      "alt": "Activation timing screen explaining the best moment to activate, with reminder choices."
      },
      {
       "file": "app-v5/google/screenshots/phone-1080x2340/06-install-esim.png",
       "thumb": "app-v5/google/screenshots/phone-1080x2340/06-install-esim.thumb.webp",
       "width": 1080,
       "height": 2340,
-      "bytes": 259664,
+      "bytes": 92796,
       "name": "06-install-esim.png",
       "title": "Install your eSIM",
       "alt": "Install your eSIM screen with a QR code and steps to connect to a private Wi-Fi network."
@@ -816,7 +876,7 @@
       "thumb": "app-v5/google/screenshots/phone-1080x2340/07-track-your-data.thumb.webp",
       "width": 1080,
       "height": 2340,
-      "bytes": 338105,
+      "bytes": 135845,
       "name": "07-track-your-data.png",
       "title": "Track your data",
       "alt": "eSIM screen showing 68 percent data left, daily usage chart and top up, rename, usage and QR actions."
@@ -826,7 +886,7 @@
       "thumb": "app-v5/google/screenshots/phone-1080x2340/08-support-with-gary.thumb.webp",
       "width": 1080,
       "height": 2340,
-      "bytes": 195862,
+      "bytes": 82353,
       "name": "08-support-with-gary.png",
       "title": "Support with Gary",
       "alt": "Chat with Gary, Openline assistant, with quick replies and an option to talk to a person."
@@ -847,7 +907,7 @@
       "thumb": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/01-home.thumb.webp",
       "width": 2560,
       "height": 1440,
-      "bytes": 217811,
+      "bytes": 213840,
       "name": "01-home.png",
       "title": "Home",
       "alt": "Openline app on a tablet: home."
@@ -857,7 +917,7 @@
       "thumb": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/02-explore.thumb.webp",
       "width": 2560,
       "height": 1440,
-      "bytes": 211857,
+      "bytes": 211879,
       "name": "02-explore.png",
       "title": "Explore",
       "alt": "Openline app on a tablet: explore."
@@ -867,7 +927,7 @@
       "thumb": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/03-choose-plan-type.thumb.webp",
       "width": 2560,
       "height": 1440,
-      "bytes": 195608,
+      "bytes": 195726,
       "name": "03-choose-plan-type.png",
       "title": "Choose a plan type",
       "alt": "Openline app on a tablet: choose a plan type."
@@ -877,7 +937,7 @@
       "thumb": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/04-cart-and-payment.thumb.webp",
       "width": 2560,
       "height": 1440,
-      "bytes": 184069,
+      "bytes": 183494,
       "name": "04-cart-and-payment.png",
       "title": "Cart and payment",
       "alt": "Openline app on a tablet: cart and payment."
@@ -887,7 +947,7 @@
       "thumb": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/05-after-paying.thumb.webp",
       "width": 2560,
       "height": 1440,
-      "bytes": 208839,
+      "bytes": 209258,
       "name": "05-after-paying.png",
       "title": "After paying",
       "alt": "Openline app on a tablet: after paying."
@@ -897,7 +957,7 @@
       "thumb": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/06-my-esims.thumb.webp",
       "width": 2560,
       "height": 1440,
-      "bytes": 181069,
+      "bytes": 180142,
       "name": "06-my-esims.png",
       "title": "My eSIMs",
       "alt": "Openline app on a tablet: my esims."
@@ -907,7 +967,7 @@
       "thumb": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/07-esim-details.thumb.webp",
       "width": 2560,
       "height": 1440,
-      "bytes": 219057,
+      "bytes": 217144,
       "name": "07-esim-details.png",
       "title": "eSIM details",
       "alt": "Openline app on a tablet: esim details."
@@ -917,7 +977,7 @@
       "thumb": "app-v5/google/screenshots/tablet-7in-and-10in-2560x1440/08-support.thumb.webp",
       "width": 2560,
       "height": 1440,
-      "bytes": 196654,
+      "bytes": 195228,
       "name": "08-support.png",
       "title": "Support",
       "alt": "Openline app on a tablet: support."

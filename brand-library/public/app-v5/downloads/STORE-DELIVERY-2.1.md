@@ -1,8 +1,19 @@
-# Openline 2.0 store delivery (App Store and Google Play)
+# Openline 2.0: store delivery 2.1 (App Store and Google Play)
 
-Date: 21 December 2026. Contents: listing text, screenshots, graphics, alt text and update checklists for both stores. The same files are in the ZIP, `openline-2.0-store-delivery.zip`.
+Date: 22 December 2026. Delivery 2.1 replaces delivery 2.0 for the same app release, Openline 2.0. Contents: listing text, screenshots, graphics, alt text and update checklists for both stores. The same files are in the ZIP, `openline-2.1-store-delivery.zip`.
 
-## What changed in 2.0
+## What changed in delivery 2.1
+
+- Every screenshot and graphic is re-captured from the current designs: glass on iOS, Material 3 on Android.
+- Phone sets now open on Home, "Your trips".
+- iPad portrait and iPhone Duo open now show the glass tab bar, which delivery 2.0 had hidden.
+- Screens are captured at each device's own shape, with no stretched frames or clipped edges.
+- iPhone sets grew from 8 to 10 images (Home and Your eSIMs added). Android phone stays at 8.
+- Google Play description now describes the Android design, not the iOS glass one.
+- Demo dates moved to 2027. Delete any 2.0 screenshots already uploaded and use these.
+- Check every image at https://brand.openline.com/review/ before uploading.
+
+## What is new in the app (2.0)
 
 - Redesigned app: glass look on iOS, Material 3 on Android.
 - iPad and Android tablet layouts.
@@ -13,10 +24,10 @@ Date: 21 December 2026. Contents: listing text, screenshots, graphics, alt text 
 
 | Device | Store slot | ZIP folder | Size | Images | What to do |
 |---|---|---|---|---|---|
-| iPhone 6.9-inch | App Store, iPhone 6.9-inch | apple/screenshots/iphone-6.9in-1320x2868 | 1320 x 2868 | 8 | Upload |
-| iPhone 6.3-inch | App Store, iPhone 6.3-inch | apple/screenshots/iphone-6.3in-1206x2622 | 1206 x 2622 | 8 | Upload, required |
+| iPhone 6.9-inch | App Store, iPhone 6.9-inch | apple/screenshots/iphone-6.9in-1320x2868 | 1320 x 2868 | 10 | Upload |
+| iPhone 6.3-inch | App Store, iPhone 6.3-inch | apple/screenshots/iphone-6.3in-1206x2622 | 1206 x 2622 | 10 | Upload, required |
 | iPhone Duo, open | App Store, iPhone Duo | apple/screenshots/iphone-duo-open-2853x2007 | 2853 x 2007 | 8 | Upload if the build supports Duo |
-| iPhone Duo, closed | App Store, iPhone Duo | apple/screenshots/iphone-duo-closed-1398x2034 | 1398 x 2034 | 8 | Alternative to the open set |
+| iPhone Duo, closed | App Store, iPhone Duo | apple/screenshots/iphone-duo-closed-1398x2034 | 1398 x 2034 | 10 | Alternative to the open set |
 | iPad 13-inch, landscape | App Store, iPad 13-inch | apple/screenshots/ipad-13in-landscape-2752x2064 | 2752 x 2064 | 8 | Upload, required if the app runs on iPad |
 | iPad 13-inch, portrait | App Store, iPad 13-inch | apple/screenshots/ipad-13in-portrait-2064x2752 | 2064 x 2752 | 8 | Alternative to landscape |
 | Android phone | Google Play, Phone | google/screenshots/phone-1080x2340 | 1080 x 2340 | 8 | Upload |
@@ -25,25 +36,25 @@ Date: 21 December 2026. Contents: listing text, screenshots, graphics, alt text 
 ## Read first
 
 1. All images come from the design prototypes at [openline-anims.fly.dev/delivery/glass-app](https://openline-anims.fly.dev/delivery/glass-app) and its [tablet page](https://openline-anims.fly.dev/delivery/glass-app/tablet), not from a release build. Re-capture from the 2.0 release build before submitting. That remains a separate gate.
-2. Prices are removed from every screenshot, so a few Total and Pay values are blank. Plan labels read "Fixed usage" and "Unlimited usage". The demo identity is Alex Martin, alex@example.com.
+2. Prices are removed from every screenshot; pay bars show the plan instead. Plan labels read "Fixed usage" and "Unlimited usage". The demo identity is Alex Martin, alex@example.com, and demo dates fall in 2027.
 3. Confirm against the shipped build: the "190+ countries" claim, iPad, iPhone Duo and tablet support, and the payment methods named in the text. They must match what the reviewer notes say. Reviewer notes are not part of this package.
-4. The same files, with copy buttons and a tickable checklist, are on https://brand.openline.com/app (App Store) and https://brand.openline.com/app?store=google (Google Play).
+4. The same files, with copy buttons and a tickable checklist, are on https://brand.openline.com/app (App Store) and https://brand.openline.com/app?store=google (Google Play). The visual review page is https://brand.openline.com/review/.
 5. No comparative claims ("cheaper", "Tier-1") are used.
 
 ## Package map
 
 ```
-openline-2.0-store-delivery/
-  STORE-DELIVERY-2.0.md
+openline-2.1-store-delivery/
+  STORE-DELIVERY-2.1.md
   listing.json
   apple/
     listing.md
     graphics/  app-icon-1024.png, header.png, search.png, search-1920.png, universal.png, alternates/ (light variants)
     screenshots/
-      iphone-6.9in-1320x2868/   8 images
-      iphone-6.3in-1206x2622/   8 images
+      iphone-6.9in-1320x2868/   10 images
+      iphone-6.3in-1206x2622/   10 images
       iphone-duo-open-2853x2007/     8 images
-      iphone-duo-closed-1398x2034/   8 images
+      iphone-duo-closed-1398x2034/   10 images
       ipad-13in-landscape-2752x2064/   8 images
       ipad-13in-portrait-2064x2752/    8 images
   google/
@@ -55,7 +66,7 @@ openline-2.0-store-delivery/
       screenshot-alt-text.md
 ```
 
-Phone order (iPhone, iPhone Duo closed, Android phone): 01 explore countries, 02 choose plan type, 03 pick your data, 04 pay your way, 05 activation timing, 06 install eSIM, 07 track your data, 08 support with Gary. Large-screen order (iPad, iPhone Duo open, Android tablet): 01 home, 02 explore, 03 choose plan type, 04 cart and payment, 05 after paying, 06 My eSIMs, 07 eSIM details, 08 support.
+iPhone order (6.9, 6.3, Duo closed): 01 your trips, 02 explore countries, 03 choose plan type, 04 pick your data, 05 pay your way, 06 activation timing, 07 install eSIM, 08 track your data, 09 your eSIMs, 10 support with Gary. Android phone order: 01 your trips, 02 explore countries, 03 choose plan type, 04 pick your data, 05 pay your way, 06 install eSIM, 07 track your data, 08 support with Gary. Large-screen order (iPad, iPhone Duo open, Android tablet): 01 home, 02 explore, 03 choose plan type, 04 cart and payment, 05 after paying, 06 My eSIMs, 07 eSIM details, 08 support.
 
 # Apple App Store
 
@@ -127,8 +138,8 @@ Openline 2.0 is a new app.
 
 Where: version page > App Previews and Screenshots > iPhone.
 
-1. iPhone 6.9-inch: upload the 8 files in `iphone-6.9in-1320x2868`, in number order.
-2. iPhone 6.3-inch: upload the 8 files in `iphone-6.3in-1206x2622`, in number order.
+1. iPhone 6.9-inch: upload the 10 files in `iphone-6.9in-1320x2868`, in number order.
+2. iPhone 6.3-inch: upload the 10 files in `iphone-6.3in-1206x2622`, in number order.
 
 ## Screenshots: iPhone Duo
 
@@ -204,7 +215,7 @@ Openline: Travel eSIM Data
 Travel eSIM data for 190+ countries. Install in minutes. 24/7 live chat help.
 ```
 
-### Full description (1851/4000)
+### Full description (1862/4000)
 
 ```
 Heading abroad? Roaming charges from your home operator can catch you off guard. Openline gives you a separate travel eSIM for mobile data, so maps, messages and travel apps stay within reach.
@@ -212,8 +223,8 @@ Heading abroad? Roaming charges from your home operator can catch you off guard.
 Choose Fixed usage for a set data allowance or Unlimited usage for the days you need, where available. Browse countries and regions, compare plans and review the validity, fair-use and usage terms before you pay. Your plan starts when you activate it, not when you buy.
 
 NEW IN OPENLINE 2.0
-- A redesigned app with a glass look and a floating tab bar.
-- Tablet layouts for large screens, with a sidebar and a list-and-detail view.
+- A redesigned app with Material 3 and a bottom navigation bar.
+- Tablet layouts for large screens, with a navigation rail and a list-and-detail view.
 - More ways to pay: Google Pay, cards, local payment methods and crypto.
 - Guided activation: when to activate, where to install and a reminder before you fly.
 - My eSIMs: check remaining data, top up, rename, organise in folders and replace a profile.

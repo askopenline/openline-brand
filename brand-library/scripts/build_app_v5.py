@@ -1,4 +1,4 @@
-"""Builds public/app-v5 (Openline 2.0 delivery) from a package folder.
+"""Builds public/app-v5 (Openline 2.0 app, store delivery 2.1) from a package folder.
 usage: python3 scripts/build_app_v5.py <pkg-dir> <listing.json>"""
 import json, os, re, shutil, sys
 from pathlib import Path
@@ -12,7 +12,7 @@ def put(src, rel):
     im = Image.open(d); w, h = im.size
     t = d.with_suffix('.thumb.webp'); th = im.convert('RGB'); th.thumbnail((640, 640)); th.save(t, 'WEBP', quality=78)
     return {'file': 'app-v5/' + rel, 'thumb': 'app-v5/' + str(Path(rel).with_suffix('.thumb.webp')), 'width': w, 'height': h, 'bytes': d.stat().st_size}
-TITLES = {'explore-countries':'Explore countries','choose-plan-type':'Choose a plan type','pick-your-data':'Pick your data','pay-your-way':'Pay your way','activation-timing':'Activation timing','install-esim':'Install your eSIM','track-your-data':'Track your data','support-with-gary':'Support with Gary','home':'Home','explore':'Explore','cart-and-payment':'Cart and payment','after-paying':'After paying','my-esims':'My eSIMs','esim-details':'eSIM details','support':'Support'}
+TITLES = {'explore-countries':'Explore countries','choose-plan-type':'Choose a plan type','pick-your-data':'Pick your data','pay-your-way':'Pay your way','activation-timing':'Activation timing','install-esim':'Install your eSIM','track-your-data':'Track your data','support-with-gary':'Support with Gary','your-trips':'Your trips (Home)','your-esims':'Your eSIMs','home':'Home','explore':'Explore','cart-and-payment':'Cart and payment','after-paying':'After paying','my-esims':'My eSIMs','esim-details':'eSIM details','support':'Support'}
 def title(n): return TITLES[re.sub(r'^\d+-', '', n)]
 alts = [re.sub(r'^\d+\.\s*|\s*\(\d+\)$', '', l) for l in (pkg/'google/screenshots/screenshot-alt-text.md').read_text().splitlines() if re.match(r'^\d+\. ', l)]
 def shots(store, folder, label, spec, kind, device=None, status='Upload', when=''):
@@ -28,7 +28,7 @@ def gfx(store, rel, title_, req, spec, note=None, alt=None):
     for x in f: x['name'] = Path(x['file']).name; x['alternate'] = 'alternates' in x['file']
     return {'id': Path(rel).stem, 'title': title_, 'requirement': req, 'spec': spec, 'note': note, 'files': f}
 A, G = listing['apple'], listing['google']
-data = {'version': '2.0', 'date': '21 December 2026',
+data = {'version': '2.1', 'date': '22 December 2026',
  'apple': {'listing': {'name': A['name'], 'subtitle': A['subtitle'], 'promotional': A['promotional'], 'keywords': A['keywords'], 'description': A['description'], 'whatsNew': A['whatsNew']},
   'graphics': [
    gfx('apple', 'app-icon-1024.png', 'App icon', 'Required', '1024 x 1024 px, PNG, no transparency.'),
@@ -48,7 +48,7 @@ data = {'version': '2.0', 'date': '21 December 2026',
    gfx('google', 'app-icon-512.png', 'App icon', 'Required', '512 x 512 px, 32-bit PNG with alpha.'),
    gfx('google', 'feature-graphic-1024x500.png', 'Feature graphic', 'Required', '1024 x 500 px, PNG or JPEG.', None, 'alternates/feature-graphic-light-1024x500.png')],
   'shotsets': [
-   shots('google', 'phone-1080x2340', 'Phone', '1080 x 2340 px. 2 to 8 allowed, 8 delivered.', 'phone'),
+   shots('google', 'phone-1080x2340', 'Phone', '1080 x 2340 px. 2 to 8 allowed, 8 delivered. Opens on Home.', 'phone'),
    shots('google', 'tablet-7in-and-10in-2560x1440', 'Tablet, 7-inch and 10-inch', '2560 x 1440 px landscape. Upload the same 8 files to the 7-inch slot and to the 10-inch slot.', 'tablet', 'Android tablet', 'Upload to both slots')]}}
 json.dump(data, open(out/'delivery.json', 'w'), indent=1)
 print(sum(f.stat().st_size for f in out.rglob('*') if f.is_file())//1000000, 'MB')

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Openline store screenshots 2.1: review</title>
+<style>
+@font-face{font-family:Inter;src:url(/fonts/inter-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Inter;src:url(/fonts/inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:Inter;src:url(/fonts/inter-latin-800-normal.woff2);font-weight:800}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#faf9f6;color:#171717;padding-bottom:96px}
+a{color:#a93e00}button{font:inherit;cursor:pointer}
+.wrap{max-width:1360px;margin:0 auto;padding:0 20px}
+header h1{font-size:clamp(26px,4vw,40px);margin:32px 0 8px;letter-spacing:-.02em}header p{margin:0 0 8px;color:#555;max-width:760px;line-height:1.55}
+.top{font-size:14px;padding-top:20px;display:flex;gap:18px;flex-wrap:wrap}
+.changes{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin:24px 0}
+.chg{background:#fff;border:1px solid #e7e3da;border-radius:16px;padding:16px}.chg h3{margin:0 0 4px;font-size:16px}.chg p{margin:0 0 12px;font-size:13px;color:#555;line-height:1.45}
+.pair{display:flex;gap:10px;align-items:flex-start}.pair figure{margin:0;flex:1;min-width:0}.pair img{width:100%;border-radius:8px;border:1px solid #ddd;display:block}.pair figcaption{font-size:12px;font-weight:600;margin-top:6px;color:#666}.pair figure:last-child figcaption{color:#a93e00}
+nav{position:sticky;top:0;z-index:5;background:#faf9f6ee;backdrop-filter:blur(10px);border-bottom:1px solid #e7e3da}
+nav .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+nav button{white-space:nowrap;border:1px solid #ddd8cd;background:#fff;border-radius:99px;padding:8px 14px;font-size:14px}
+nav button[aria-selected=true]{background:#171717;color:#fff;border-color:#171717}nav small{opacity:.65;margin-left:6px}
+.sethead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:22px 0 14px}.sethead h2{margin:0;font-size:22px}.sethead span{font-size:14px;color:#666}
+.btn{border:1px solid #ccc6ba;background:#fff;border-radius:10px;padding:9px 14px;font-size:14px;font-weight:600}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}.grid.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr))}
+.card{background:#fff;border:2px solid #e7e3da;border-radius:16px;padding:10px;min-width:0}.card.ok{border-color:#1fa463}.card.no{border-color:#ff6418}
+.shot{display:block;width:100%;border:0;padding:0;background:#f1eee7;border-radius:10px;overflow:hidden}.shot img{display:block;width:100%;height:auto}
+.card h3{font-size:14px;margin:10px 2px 8px}.acts{display:flex;gap:8px}.acts .btn{flex:1}
+.btn.on-ok{background:#137a47;border-color:#137a47;color:#fff}.btn.on-no{background:#b84400;border-color:#b84400;color:#fff}
+textarea{width:100%;margin-top:8px;border:1px solid #ccc6ba;border-radius:10px;padding:8px;font:inherit;font-size:14px;min-height:64px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#171717;color:#fff;z-index:6}.bar .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:12px;padding-bottom:12px;font-size:14px}
+.bar .btn{background:#ff6418;border-color:#ff6418;color:#171717}
+dialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;border:0;padding:12px;background:#111;color:#fff}
+dialog[open]{display:flex;flex-direction:column;gap:10px}dialog .row{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap}
+dialog .stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}dialog img{max-width:100%;max-height:100%;object-fit:contain}
+</style></head><body>
+<div class="wrap"><div class="top"><a href="/app">Upload kit (App Store)</a><a href="/app?store=google">Upload kit (Google Play)</a><a href="/app-v5/downloads/openline-2.1-store-delivery.zip__V__">Full ZIP</a></div>
+<header><h1>Store screenshots 2.1: your sign-off</h1><p>Every image Kerem will upload, by device. Tap an image to see it full size, mark it OK or Change, add a note, then copy your feedback and send it back. Choices are saved in this browser only.</p><p>These are captures of the design prototypes (iOS glass, Android Material 3), not of a release build. iPhone Duo images are layout mockups.</p></header>
+<section class="changes">
+<div class="chg"><h3>Home comes first</h3><p>Phone sets now open on "Your trips", at the device's own shape.</p><div class="pair"><figure><img src="/review/before/iphone.webp__V__" alt="Delivery 2.0 first iPhone image"><figcaption>2.0</figcaption></figure><figure><img id="a-iphone" alt="Delivery 2.1 first iPhone image"><figcaption>2.1</figcaption></figure></div></div>
+<div class="chg"><h3>iPad tab bar is back</h3><p>2.0 had hidden the glass tab bar in iPad portrait.</p><div class="pair"><figure><img src="/review/before/ipad.webp__V__" alt="Delivery 2.0 iPad portrait"><figcaption>2.0</figcaption></figure><figure><img id="a-ipad" alt="Delivery 2.1 iPad portrait"><figcaption>2.1</figcaption></figure></div></div>
+<div class="chg"><h3>iPhone Duo open, same fix</h3><p>The open Duo layout shows its navigation again.</p><div class="pair"><figure><img src="/review/before/duo.webp__V__" alt="Delivery 2.0 Duo open"><figcaption>2.0</figcaption></figure><figure><img id="a-duo" alt="Delivery 2.1 Duo open"><figcaption>2.1</figcaption></figure></div></div>
+</section></div>
+<nav aria-label="Device"><div class="wrap" role="tablist" id="tabs"></div></nav>
+<main class="wrap"><div class="sethead"><div><h2 id="sh"></h2><span id="sm"></span></div><button class="btn" id="all">Mark this set OK</button></div><div class="grid" id="grid"></div></main>
+<div class="bar"><div class="wrap"><span id="count" role="status"></span><button class="btn" id="copy">Copy my feedback</button></div></div>
+<dialog id="dlg" aria-label="Full size image"><div class="row"><strong id="dt"></strong></div><div class="stage"><img id="di" alt=""></div><div class="row"><button class="btn" id="prev">Previous</button><button class="btn" id="dok">OK</button><button class="btn" id="dno">Change</button><button class="btn" id="next">Next</button><button class="btn" id="close">Close</button></div></dialog>
+<script>
+const SETS=__SETS__,KEY='openline-review-2.1',$=i=>document.getElementById(i);
+let st={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+let cur=0,at=0;const all=SETS.flatMap(s=>s.files);
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const el=(t,p={},...c)=>{const e=Object.assign(document.createElement(t),p);e.append(...c);return e};
+$('a-iphone').src=SETS[0].files[0].th;$('a-ipad').src=SETS[5].files[0].th;$('a-duo').src=SETS[2].files[2].th;
+function set(k,v){st[k]=st[k]||{};st[k].v=st[k].v===v?'':v;save();render()}
+function counts(){const n=all.filter(f=>st[f.k]?.v).length,c=all.filter(f=>st[f.k]?.v==='no').length;$('count').textContent=`${n} of ${all.length} reviewed, ${c} to change`;
+ [...$('tabs').children].forEach((b,i)=>b.lastChild.textContent=SETS[i].files.filter(f=>st[f.k]?.v).length+'/'+SETS[i].files.length)}
+function render(){const s=SETS[cur];$('sh').textContent=s.label;$('sm').replaceChildren(s.spec,...(s.source?['. ',el('a',{href:s.source,target:'_blank',rel:'noreferrer',textContent:'Open the design source'})]:[]));
+ [...$('tabs').children].forEach((b,i)=>b.setAttribute('aria-selected',i===cur));
+ const g=$('grid');g.className='grid'+(s.files[0].w>s.files[0].h?' wide':'');
+ g.replaceChildren(...s.files.map((f,i)=>{const v=st[f.k]?.v||'';
+  const c=el('article',{className:'card '+v},el('button',{className:'shot',onclick:()=>open(i),ariaLabel:'View '+f.t+' full size'},el('img',{src:f.w>f.h?f.src:f.th,alt:f.t,loading:'lazy',width:f.w,height:f.h})),el('h3',{textContent:String(i+1).padStart(2,'0')+'  '+f.t}),
+   el('div',{className:'acts'},el('button',{className:'btn'+(v==='ok'?' on-ok':''),textContent:'OK',ariaPressed:v==='ok',onclick:()=>set(f.k,'ok')}),el('button',{className:'btn'+(v==='no'?' on-no':''),textContent:'Change',ariaPressed:v==='no',onclick:()=>set(f.k,'no')})));
+  if(v==='no')c.append(el('textarea',{placeholder:'What should change?',ariaLabel:'Note for '+f.t,value:st[f.k].n||'',oninput:e=>{st[f.k].n=e.target.value;save()}}));return c}));
+ counts()}
+function show(){const f=SETS[cur].files[at],v=st[f.k]?.v;$('di').src=f.src;$('di').alt=f.t;$('dt').textContent=`${SETS[cur].label} ${at+1}/${SETS[cur].files.length}: ${f.t}`;$('dok').className='btn'+(v==='ok'?' on-ok':'');$('dno').className='btn'+(v==='no'?' on-no':'')}
+function open(i){at=i;show();$('dlg').showModal()}
+const step=d=>{const n=SETS[cur].files.length;at=(at+d+n)%n;show()};
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('close').onclick=()=>$('dlg').close();
+$('dok').onclick=()=>{set(SETS[cur].files[at].k,'ok');show()};$('dno').onclick=()=>{set(SETS[cur].files[at].k,'no');show()};
+$('dlg').onkeydown=e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)};
+$('all').onclick=()=>{SETS[cur].files.forEach(f=>{st[f.k]=st[f.k]||{};st[f.k].v='ok'});save();render()};
+$('copy').onclick=async()=>{const L=['Openline screenshots 2.1, my feedback'];SETS.forEach(s=>{const no=s.files.filter(f=>st[f.k]?.v==='no'),ok=s.files.filter(f=>st[f.k]?.v==='ok').length;L.push(`${s.label}: ${ok} OK, ${no.length} to change, ${s.files.length-ok-no.length} not reviewed`);no.forEach(f=>L.push(`  - ${f.k.split('/')[1]}: ${st[f.k].n||'(no note)'}`))});
+ const t=L.join('\n');try{await navigator.clipboard.writeText(t);$('copy').textContent='Copied';setTimeout(()=>$('copy').textContent='Copy my feedback',1800)}catch(e){prompt('Copy this text',t)}};
+SETS.forEach((s,i)=>$('tabs').append(el('button',{role:'tab',onclick:()=>{cur=i;render()}},s.label,el('small'))));render();
+</script></body></html>

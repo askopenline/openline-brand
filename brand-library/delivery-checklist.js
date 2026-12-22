@@ -18,7 +18,7 @@ export const CHECK={
   D('d-listing','Listing text and What\'s New pasted','dl-listing','Distribution > version page'),
   D('d-category','Category set to Travel','dl-category','App Information'),
   D('d-graphics','Icon, header and search graphics uploaded','dl-graphics','Product page assets'),
-  D('d-iphone','iPhone screenshots uploaded: 6.9-inch and 6.3-inch, 8 each','screens-iphone-6.9in-1320x2868','Version page > App Previews and Screenshots > iPhone'),
+  D('d-iphone','iPhone screenshots uploaded: 6.9-inch and 6.3-inch, 10 each','screens-iphone-6.9in-1320x2868','Version page > App Previews and Screenshots > iPhone'),
   D('d-duo','iPhone Duo screenshots uploaded: open set, 8 images (only if the build supports Duo)','screens-iphone-duo-open-2853x2007','Version page > App Previews and Screenshots > iPhone Duo'),
   D('d-ipad','iPad screenshots uploaded: 13-inch landscape set, 8 images','screens-ipad-13in-landscape-2752x2064','Version page > App Previews and Screenshots > iPad'),
   P('account','Developer account and seller name','Organization account. Seller name shown on the store: Openline. Legal entity: Openline EOOD, matching the D-U-N-S record. Account Holder: Paul Fleury.','App Store Connect > Business / Users and Access'),

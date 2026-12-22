@@ -6,7 +6,7 @@ import {CHECKED} from './submission-fields.js';
 import {makeZip,saveBlob} from './selection-zip.js';
 import {routeParams,routeURL} from './routing.js';
 import './app-delivery.css';
-const V='?v=5-1-0',KEY='openline-delivery-checklist-v2',STORE={apple:'App Store',google:'Google Play'};
+const V='?v=5-2-0',KEY='openline-delivery-checklist-v2',STORE={apple:'App Store',google:'Google Play'};
 const PROOFED=DATA.date;
 const VERSION=DATA.version;
 const SPECURL={apple:'https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/',google:'https://support.google.com/googleplay/android-developer/answer/9866151'};
@@ -66,13 +66,13 @@ export default function AppDelivery(){
    const got=await fetchAll(files);
    const readme=`# Openline ${STORE[store]} delivery (${VERSION}, ${PROOFED})\n\nUpload order:\n1. listing.md: paste each field into ${CONSOLE[store]}.\n2. category.md: select the category.\n3. graphics/ and screenshots/: upload each size into its own slot. Files in alternates/ are optional. iPad 13-inch: landscape set by default. iPhone Duo: open set, only if the build supports Duo.\n4. checklist.md: complete every declaration and console item.\n5. Upload the signed build and submit.\n\nStore requirements last checked ${CHECKED}. Images come from the 2.0 design prototype: replace them with release-build captures before submitting. This is a creative handoff, not store approval.\n`;
    const extra=[{name:'README.md',data:readme},{name:'HANDOFF.md',data:handoffMd(store)},{name:'listing.md',data:listingMd(store)},{name:'listing.json',data:JSON.stringify(text,null,2)},{name:'category.md',data:categoryMd(store)},{name:'checklist.md',data:checklistMd(store,done)},...(store==='google'?[{name:'screenshot-alt-text.md',data:altMd()}]:[])];
-   saveBlob(await makeZip([...extra,...got]),`openline-${store==='apple'?'app-store':'google-play'}-delivery-2.0.zip`);setToast('Package ready');
+   saveBlob(await makeZip([...extra,...got]),`openline-${store==='apple'?'app-store':'google-play'}-delivery-2.1.zip`);setToast('Package ready');
   }catch(err){setToast(err.message)}finally{setBusy(false)}
  }
  const shown=openOnly?list.filter(f=>!done[store+':'+f.id]):list;
  const open=list.filter(f=>!done[store+':'+f.id]);
  return <div className="dl">
-  <div className="page-heading"><div><span className="eyebrow">Openline / App & store</span><h1>App & store.</h1><p>Openline 2.0 delivery. Everything an engineer needs to publish on the App Store and Google Play.</p></div></div>
+  <div className="page-heading"><div><span className="eyebrow">Openline / App & store</span><h1>App & store.</h1><p>Openline 2.0, store delivery 2.1. Everything an engineer needs to publish on the App Store and Google Play.</p></div><a className="button primary" href="/review/">Review all screens <ChevronRight size={18}/></a></div>
   <div className="dl-status"><span className="dl-stamp"><Check size={14}/> Prepared {PROOFED} for Openline {VERSION}</span><span>Store requirements last checked {CHECKED}</span><span>Not a store approval. Screenshots are prototype captures: re-capture from the release build before submitting.</span></div>
   <div className="dl-bar"><div className="dl-switch" role="group" aria-label="Store">{['apple','google'].map(s=><button key={s} aria-pressed={store===s} onClick={()=>pick(s)}>{STORE[s]}<small>{count(s)[0]}/{count(s)[1]}</small></button>)}</div>
    <nav aria-label="Sections">{[['dl-listing','Listing'],['dl-category','Category'],['dl-graphics','Graphics'],['dl-shots','Screenshots'],...(store==='apple'?[['screens-iphone-duo-open-2853x2007','iPhone Duo'],['screens-ipad-13in-landscape-2752x2064','iPad']]:[['screens-tablet-7in-and-10in-2560x1440','Tablet']]),['dl-checklist','Checklist'],['dl-download','Download']].map(([id,l])=><a key={id} href={'#'+id} onClick={e=>{e.preventDefault();document.getElementById(id)?.scrollIntoView({behavior:'smooth'})}}>{l}</a>)}</nav></div>
@@ -109,7 +109,7 @@ export default function AppDelivery(){
    {GROUPS.map(g=>{const L=shown.filter(f=>f.group===g);if(!L.length)return null;const gd=items(store).filter(f=>f.group===g&&done[store+':'+f.id]).length,gt=items(store).filter(f=>f.group===g).length;return <div key={g} className="dl-group"><h3>{g}<small>{gd}/{gt}</small></h3><ul>{L.map(f=>{const on=Boolean(done[store+':'+f.id]);return <li key={f.id} className={on?'is-done':''}><label><input type="checkbox" checked={on} onChange={()=>toggle(f.id)} aria-label={f.label}/><span className="dl-box" aria-hidden="true">{on&&<Check size={13}/>}</span></label><div><h4>{f.label}</h4>{f.provide&&<div className="dl-provide"><p>{f.provide}</p><button className="dl-copy" onClick={()=>copy(f.provide,'Text')} aria-label={'Copy text for '+f.label}><Copy size={13}/> Copy</button></div>}<p className="dl-links">{f.where&&<span>{f.where}</span>}{f.jump&&<a href={'#'+f.jump} onClick={e=>{e.preventDefault();document.getElementById(f.jump)?.scrollIntoView({behavior:'smooth'})}}>Show it above</a>}{f.src&&<a href={f.src} target="_blank" rel="noreferrer">Official guidance <ExternalLink size={12}/></a>}</p></div></li>})}</ul></div>})}
   </section>
 
-  <section id="dl-download" className="dl-section dl-download"><div><span className="eyebrow">6 / Package</span><h2>Take it all in one ZIP.</h2><p>Listing text, category, checklist, icon, graphics and screenshots for {STORE[store]}, named in upload order{store==='google'?', with alt text':''}.</p></div><button className="button primary" disabled={busy} onClick={pack}>{busy?'Preparing…':`Download ${STORE[store]} package`} <Download size={16}/></button><a className="button secondary" href={'./app-v5/downloads/openline-2.0-store-delivery.zip'+V} download>Both stores, one ZIP <Download size={16}/></a></section>
+  <section id="dl-download" className="dl-section dl-download"><div><span className="eyebrow">6 / Package</span><h2>Take it all in one ZIP.</h2><p>Listing text, category, checklist, icon, graphics and screenshots for {STORE[store]}, named in upload order{store==='google'?', with alt text':''}.</p></div><button className="button primary" disabled={busy} onClick={pack}>{busy?'Preparing…':`Download ${STORE[store]} package`} <Download size={16}/></button><a className="button secondary" href={'./app-v5/downloads/openline-2.1-store-delivery.zip'+V} download>Both stores, one ZIP <Download size={16}/></a></section>
   {toast&&<div className="dl-toast" role="status">{toast}</div>}
  </div>
 }
