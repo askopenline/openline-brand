@@ -1,4 +1,4 @@
-"""Builds public/app-v5 (Openline 2.0 app, store delivery 2.1) from a package folder.
+"""Builds public/app-v5 (Openline 2.1 store delivery) from a package folder.
 usage: python3 scripts/build_app_v5.py <pkg-dir> <listing.json>"""
 import json, os, re, shutil, sys
 from pathlib import Path
@@ -39,7 +39,7 @@ data = {'version': '2.1', 'date': '22 December 2026',
   'shotsets': [
    shots('apple', 'iphone-6.9in-1320x2868', 'iPhone 6.9-inch', '1320 x 2868 px, portrait. App Store Connect group: iPhone 6.9-inch.', 'phone', 'iPhone', 'Upload'),
    shots('apple', 'iphone-6.3in-1206x2622', 'iPhone 6.3-inch', '1206 x 2622 px, portrait. App Store Connect group: iPhone 6.3-inch.', 'phone', 'iPhone', 'Required'),
-   shots('apple', 'iphone-duo-open-2853x2007', 'iPhone Duo, open (inner display)', '2853 x 2007 px, landscape. App Store Connect group: iPhone Duo. This is the recommended Duo set.', 'duo-open', 'iPhone Duo', 'Upload if the build supports Duo', 'Uploading Duo screenshots adds a badge saying the app is made for iPhone Duo. Upload only once the 2.0 build runs properly on iPhone Duo. Apple requires them from April 2027 for apps built with the iOS 27.1 SDK or later.'),
+   shots('apple', 'iphone-duo-open-2853x2007', 'iPhone Duo, open (inner display)', '2853 x 2007 px, landscape. App Store Connect group: iPhone Duo. This is the recommended Duo set.', 'duo-open', 'iPhone Duo', 'Upload if the build supports Duo', 'Uploading Duo screenshots adds a badge saying the app is made for iPhone Duo. Upload only once the 2.1 build runs properly on iPhone Duo. Apple requires them from April 2027 for apps built with the iOS 27.1 SDK or later.'),
    shots('apple', 'iphone-duo-closed-1398x2034', 'iPhone Duo, closed (outer display)', '1398 x 2034 px, portrait. Same iPhone Duo group.', 'duo-closed', 'iPhone Duo', 'Alternative', 'Use instead of the open set, or replace a few open images. Up to 10 images per size.'),
    shots('apple', 'ipad-13in-landscape-2752x2064', 'iPad 13-inch, landscape', '2752 x 2064 px. App Store Connect group: iPad 13-inch. This is the recommended iPad set.', 'tablet', 'iPad', 'Required if the app runs on iPad', 'Apple scales this set down for smaller iPads.'),
    shots('apple', 'ipad-13in-portrait-2064x2752', 'iPad 13-inch, portrait', '2064 x 2752 px. Same iPad 13-inch group.', 'tablet', 'iPad', 'Alternative', 'Use instead of landscape, not together.')]},

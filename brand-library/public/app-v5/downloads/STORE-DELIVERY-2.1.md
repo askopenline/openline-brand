@@ -1,6 +1,6 @@
-# Openline 2.0: store delivery 2.1 (App Store and Google Play)
+# Openline 2.1 store delivery (App Store and Google Play)
 
-Date: 22 December 2026. Delivery 2.1 replaces delivery 2.0 for the same app release, Openline 2.0. Contents: listing text, screenshots, graphics, alt text and update checklists for both stores. The same files are in the ZIP, `openline-2.1-store-delivery.zip`.
+Date: 22 December 2026. This replaces delivery 2.0. App version: 2.1.x. Contents: listing text, screenshots, graphics, alt text and update checklists for both stores. The same files are in the ZIP, `openline-2.1-store-delivery.zip`.
 
 ## What changed in delivery 2.1
 
@@ -13,7 +13,7 @@ Date: 22 December 2026. Delivery 2.1 replaces delivery 2.0 for the same app rele
 - Demo dates moved to 2027. Delete any 2.0 screenshots already uploaded and use these.
 - Check every image at https://brand.openline.com/review/ before uploading.
 
-## What is new in the app (2.0)
+## What is new in the app (2.1)
 
 - Redesigned app: glass look on iOS, Material 3 on Android.
 - iPad and Android tablet layouts.
@@ -35,7 +35,7 @@ Date: 22 December 2026. Delivery 2.1 replaces delivery 2.0 for the same app rele
 
 ## Read first
 
-1. All images come from the design prototypes at [openline-anims.fly.dev/delivery/glass-app](https://openline-anims.fly.dev/delivery/glass-app) and its [tablet page](https://openline-anims.fly.dev/delivery/glass-app/tablet), not from a release build. Re-capture from the 2.0 release build before submitting. That remains a separate gate.
+1. All images come from the design prototypes at [openline-anims.fly.dev/delivery/glass-app](https://openline-anims.fly.dev/delivery/glass-app) and its [tablet page](https://openline-anims.fly.dev/delivery/glass-app/tablet), not from a release build. Re-capture from the 2.1 release build before submitting. That remains a separate gate.
 2. Prices are removed from every screenshot; pay bars show the plan instead. Plan labels read "Fixed usage" and "Unlimited usage". The demo identity is Alex Martin, alex@example.com, and demo dates fall in 2027.
 3. Confirm against the shipped build: the "190+ countries" claim, iPad, iPhone Duo and tablet support, and the payment methods named in the text. They must match what the reviewer notes say. Reviewer notes are not part of this package.
 4. The same files, with copy buttons and a tickable checklist, are on https://brand.openline.com/app (App Store) and https://brand.openline.com/app?store=google (Google Play). The visual review page is https://brand.openline.com/review/.
@@ -103,7 +103,7 @@ Heading abroad? Roaming charges from your home operator can catch you off guard.
 
 Choose Fixed usage for a set data allowance or Unlimited usage for the days you need, where available. Browse countries and regions, compare plans and review the validity, fair-use and usage terms before you pay. Your plan starts when you activate it, not when you buy.
 
-NEW IN OPENLINE 2.0
+NEW IN OPENLINE 2.1
 - A redesigned app with a glass look and a floating tab bar.
 - iPad support, with a sidebar and a list-and-detail layout.
 - More ways to pay: Apple Pay, cards, local payment methods and crypto.
@@ -124,7 +124,7 @@ Questions? Reach our team any time via 24/7 live chat in the app or at openline.
 ### What's New (471/4000)
 
 ```
-Openline 2.0 is a new app.
+Openline 2.1 is a new app.
 - Redesigned with a glass look and a floating tab bar.
 - Now on iPad, with a sidebar and a list-and-detail layout.
 - More ways to pay, including Apple Pay, cards, local payment methods and crypto.
@@ -150,7 +150,7 @@ Where: version page > App Previews and Screenshots > iPhone Duo.
 | Open, inner display, landscape | iphone-duo-open-2853x2007 | 2853 x 2007 | Recommended |
 | Closed, outer display, portrait | iphone-duo-closed-1398x2034 | 1398 x 2034 | Alternative, or replace a few open images |
 
-- Upload only if the 2.0 build runs properly on iPhone Duo. Uploading Duo screenshots adds a made-for-iPhone-Duo badge to the listing.
+- Upload only if the 2.1 build runs properly on iPhone Duo. Uploading Duo screenshots adds a made-for-iPhone-Duo badge to the listing.
 - Not required today. Apple requires them from April 2027 for apps built with the iOS 27.1 SDK or later ([Apple screenshot specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/)).
 - These are layout mockups. The prototype has no Duo design, so the open set is its iPad layout and the closed set is its iPhone layout, both at Duo sizes. Replace them with captures from the real build.
 
@@ -183,11 +183,11 @@ Light variants are in `alternates/`.
 
 ## Upload steps
 
-1. App Store Connect > Apps > Openline (existing record). Create version 2.0.
+1. App Store Connect > Apps > Openline (existing record). Create version 2.1.
 2. Paste Promotional text, Description, Keywords and What's New. Name and Subtitle are under App Information.
 3. Upload the iPhone, iPhone Duo and iPad sets as described above.
 4. Upload the header and search graphics.
-5. Attach the 2.0 build. Check App Privacy, age rating and App Review information, then submit.
+5. Attach the 2.1 build. Check App Privacy, age rating and App Review information, then submit.
 
 ## Apple update checklist
 
@@ -196,7 +196,8 @@ Light variants are in `alternates/`.
 - Privacy policy URL: https://openline.com/privacy
 - Support URL: https://openline.com/contact
 - Account deletion path: once logged in, head to "Settings" (or "Me"), then "Privacy & data", then "Delete account".
-- To provide: version and build number, storefronts, support email, deletion URL, age rating answers.
+- Version: 2.1.x. Support email: ask@openline.com. Storefronts: unchanged.
+- To provide: build number, deletion URL, age rating answers.
 - Release-build screenshots replace the prototype captures.
 
 # Google Play
@@ -222,7 +223,7 @@ Heading abroad? Roaming charges from your home operator can catch you off guard.
 
 Choose Fixed usage for a set data allowance or Unlimited usage for the days you need, where available. Browse countries and regions, compare plans and review the validity, fair-use and usage terms before you pay. Your plan starts when you activate it, not when you buy.
 
-NEW IN OPENLINE 2.0
+NEW IN OPENLINE 2.1
 - A redesigned app with Material 3 and a bottom navigation bar.
 - Tablet layouts for large screens, with a navigation rail and a list-and-detail view.
 - More ways to pay: Google Pay, cards, local payment methods and crypto.
@@ -243,7 +244,7 @@ Questions? Reach our team any time via 24/7 live chat in the app or at openline.
 ### What's new (451/500)
 
 ```
-Openline 2.0 is a new app.
+Openline 2.1 is a new app.
 - Redesigned with Material 3 and a bottom navigation bar.
 - Tablet layouts for large screens.
 - More ways to pay, including Google Pay, cards, local payment methods and crypto.
@@ -268,7 +269,7 @@ Rules per [Google Play asset guidance](https://support.google.com/googleplay/and
 
 1. Play Console, Openline, Grow, Store presence, Main store listing.
 2. Paste the short and full descriptions. Upload icon, feature graphic, phone and tablet screenshots.
-3. In the release, paste What's new into the release notes for 2.0.
+3. In the release, paste What's new into the release notes for 2.1.
 4. Check Data safety, content rating and ads declaration, then roll out.
 
 ## Google update checklist
@@ -278,5 +279,6 @@ Rules per [Google Play asset guidance](https://support.google.com/googleplay/and
 - Support: https://openline.com/contact
 - Account deletion path: as above. Also provide the deletion URL.
 - Package name: com.openline.esim
-- To provide: version name and code, countries, support email, deletion URL, ads yes or no, age groups.
+- Version name: 2.1.x. Support email: ask@openline.com. Countries: unchanged.
+- To provide: version code, deletion URL, ads yes or no, age groups.
 - Release-build screenshots replace the prototype captures.
