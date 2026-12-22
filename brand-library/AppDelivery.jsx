@@ -6,7 +6,7 @@ import {CHECKED} from './submission-fields.js';
 import {makeZip,saveBlob} from './selection-zip.js';
 import {routeParams,routeURL} from './routing.js';
 import './app-delivery.css';
-const V='?v=5-4-0',KEY='openline-delivery-checklist-v2',STORE={apple:'App Store',google:'Google Play'};
+const V='?v=5-4-1',KEY='openline-delivery-checklist-v2',STORE={apple:'App Store',google:'Google Play'};
 const PROOFED=DATA.date;
 const VERSION=DATA.version;
 const SPECURL={apple:'https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/',google:'https://support.google.com/googleplay/android-developer/answer/9866151'};

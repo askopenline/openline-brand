@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 root = Path(__file__).resolve().parents[1]
 D = json.load(open(root/'public/app-v5/delivery.json'))
-V = '?v=5-4-0'
+V = '?v=5-4-1'
 HUB = 'https://openline-anims.fly.dev/delivery/'
 def slim(f, key): return {'k': key + '/' + f['name'], 't': f.get('title') or f['name'], 'src': '/' + f['file'] + V, 'th': '/' + f['thumb'] + V, 'w': f['width'], 'h': f['height']}
 def pick(store, i): return D[store]['shotsets'][i]
