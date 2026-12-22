@@ -6,7 +6,7 @@ import {CHECKED} from './submission-fields.js';
 import {makeZip,saveBlob} from './selection-zip.js';
 import {routeParams,routeURL} from './routing.js';
 import './app-delivery.css';
-const V='?v=5-3-0',KEY='openline-delivery-checklist-v2',STORE={apple:'App Store',google:'Google Play'};
+const V='?v=5-4-0',KEY='openline-delivery-checklist-v2',STORE={apple:'App Store',google:'Google Play'};
 const PROOFED=DATA.date;
 const VERSION=DATA.version;
 const SPECURL={apple:'https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/',google:'https://support.google.com/googleplay/android-developer/answer/9866151'};
@@ -22,7 +22,7 @@ const CATEGORY={
  google:{where:'Play Console > your app > Grow users > Store presence > Store settings > App category',primary:'Travel and Local',other:'Application type: App (not Game). Up to five tags.',steps:['Open Store settings for the app.','In App category, set the application type to App.','Choose Travel and Local. Google allows one category and no subcategories.','Open Manage tags and pick up to five tags that are obviously relevant to a traveler.'],why:'Google lists trip booking and trip management tools under Travel and Local. Holafly, the closest eSIM competitor on Google Play, is listed there.',avoid:[['Communications','For messaging, chat, dialers and call management.'],['Tools','Reserved for tools for Android devices.'],['Telecommunications','Google Play has no category with this name.']],sources:[['Categories and tags','https://support.google.com/googleplay/android-developer/answer/9859673']]}};
 const GROUPS=[G_DELIVERED,G_PROVIDE,G_BUILD];
 const VERIFY_LIST=[
- {id:'capture',title:'Re-capture screenshots from the release build',detail:'Every image in this package comes from the 2.1 design prototype. Replace them with captures from the signed 2.1 release build on real devices or simulators, same sizes and order. Prices are removed from the prototype captures, so a few Total and Pay values are blank.'},
+ {id:'capture',title:'Re-capture screenshots from the release build',detail:'Every image in this package comes from the 2.1 design prototype. Send captures from the signed 2.1 release build so they can be placed in the same store layout. Take them on real devices or simulators, same sizes and order. Prices are removed from the prototype captures, so a few Total and Pay values are blank.'},
  {id:'claims',title:'Confirm the 2.1 claims',detail:'Check 190+ countries, iPad and tablet support, folders, credits and invoices, and the payment methods named in the text (Apple Pay or Google Pay, cards, local payment methods, crypto) against the shipped build. The payment description must match the reviewer notes.'},
  {id:'labels',title:'Plan labels',detail:'Screens and text use Fixed usage and Unlimited usage. Verify destination availability, fair-use terms, hotspot and speeds in the release.'},
  {id:'install',title:'Installation guidance',detail:'Validate on release devices: home-line data roaming off, Openline as data line, Openline roaming on, automatic data switching off where supported. Home-line calls and SMS may still incur charges. Device setting names vary.'},

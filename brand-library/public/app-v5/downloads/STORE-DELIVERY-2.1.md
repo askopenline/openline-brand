@@ -7,6 +7,7 @@ Date: 22 December 2026. This replaces delivery 2.0. App version: 2.1.x. Contents
 - Every screenshot and graphic is re-captured from the current designs: glass on iOS, Material 3 on Android.
 - Phone sets now open on Home, "Your trips".
 - iPad portrait and iPhone Duo open now show the glass tab bar, which delivery 2.0 had hidden.
+- Screenshots are designed store frames with headlines, not plain captures.
 - Screens are captured at each device's own shape, with no stretched frames or clipped edges.
 - iPhone sets grew from 8 to 10 images (Home and Your eSIMs added). Android phone stays at 8.
 - Google Play description now describes the Android design, not the iOS glass one.
@@ -35,7 +36,7 @@ Date: 22 December 2026. This replaces delivery 2.0. App version: 2.1.x. Contents
 
 ## Read first
 
-1. All images come from the design prototypes at [openline-anims.fly.dev/delivery/glass-app](https://openline-anims.fly.dev/delivery/glass-app) and its [tablet page](https://openline-anims.fly.dev/delivery/glass-app/tablet), not from a release build. Re-capture from the 2.1 release build before submitting. That remains a separate gate.
+1. All images come from the design prototypes at [openline-anims.fly.dev/delivery/glass-app](https://openline-anims.fly.dev/delivery/glass-app) and its [tablet page](https://openline-anims.fly.dev/delivery/glass-app/tablet), not from a release build. Each one is set in the Openline store layout: logo, headline, and the screen in a device shape (Google images have no hardware bezel). Before submitting, send release-build captures so they can be placed in the same layout. That remains a separate gate.
 2. Prices are removed from every screenshot; pay bars show the plan instead. Plan labels read "Fixed usage" and "Unlimited usage". The demo identity is Alex Martin, alex@example.com, and demo dates fall in 2027.
 3. Confirm against the shipped build: the "190+ countries" claim, iPad, iPhone Duo and tablet support, and the payment methods named in the text. They must match what the reviewer notes say. Reviewer notes are not part of this package.
 4. The same files, with copy buttons and a tickable checklist, are on https://brand.openline.com/app (App Store) and https://brand.openline.com/app?store=google (Google Play). The visual review page is https://brand.openline.com/review/.
@@ -152,7 +153,7 @@ Where: version page > App Previews and Screenshots > iPhone Duo.
 
 - Upload only if the 2.1 build runs properly on iPhone Duo. Uploading Duo screenshots adds a made-for-iPhone-Duo badge to the listing.
 - Not required today. Apple requires them from April 2027 for apps built with the iOS 27.1 SDK or later ([Apple screenshot specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/)).
-- These are layout mockups. The prototype has no Duo design, so the open set is its iPad layout and the closed set is its iPhone layout, both at Duo sizes. Replace them with captures from the real build.
+- These are layout mockups. The prototype has no Duo design, so the open set is its iPad layout and the closed set is its iPhone layout, both at Duo sizes. Replace the screens with captures from the real build, in the same layout.
 
 ## Screenshots: iPad
 
@@ -198,7 +199,7 @@ Light variants are in `alternates/`.
 - Account deletion path: once logged in, head to "Settings" (or "Me"), then "Privacy & data", then "Delete account".
 - Version: 2.1.x. Support email: ask@openline.com. Storefronts: unchanged.
 - To provide: build number, deletion URL, age rating answers.
-- Release-build screenshots replace the prototype captures.
+- Release-build captures replace the prototype screens inside the same layout.
 
 # Google Play
 
@@ -281,4 +282,4 @@ Rules per [Google Play asset guidance](https://support.google.com/googleplay/and
 - Package name: com.openline.esim
 - Version name: 2.1.x. Support email: ask@openline.com. Countries: unchanged.
 - To provide: version code, deletion URL, ads yes or no, age groups.
-- Release-build screenshots replace the prototype captures.
+- Release-build captures replace the prototype screens inside the same layout.
