@@ -1,17 +1,17 @@
 # Openline 2.1 store delivery (App Store and Google Play)
 
-Date: 22 December 2026. This replaces delivery 2.0. App version: 2.1.x. Contents: listing text, screenshots, graphics, alt text and update checklists for both stores. The same files are in the ZIP, `openline-2.1-store-delivery.zip`.
+Date: 22 December 2026. This replaces the previous delivery. App version: 2.1.x. Contents: listing text, screenshots, graphics, alt text and update checklists for both stores. The same files are in the ZIP, `openline-2.1-store-delivery.zip`.
 
 ## What changed in delivery 2.1
 
 - Every screenshot and graphic is re-captured from the current designs: glass on iOS, Material 3 on Android.
 - Phone sets now open on Home, "Your trips".
-- iPad portrait and iPhone Duo open now show the glass tab bar, which delivery 2.0 had hidden.
+- iPad portrait and iPhone Duo open now show the glass tab bar, which the previous delivery had hidden.
 - Screenshots are designed store frames with headlines, not plain captures.
 - Screens are captured at each device's own shape, with no stretched frames or clipped edges.
 - iPhone sets grew from 8 to 10 images (Home and Your eSIMs added). Android phone stays at 8.
 - Google Play description now describes the Android design, not the iOS glass one.
-- Demo dates moved to 2027. Delete any 2.0 screenshots already uploaded and use these.
+- Demo dates moved to 2027. Delete any earlier screenshots already uploaded and use these.
 - Check every image at https://brand.openline.com/review/ before uploading.
 
 ## What is new in the app (2.1)
